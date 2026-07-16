@@ -43,8 +43,8 @@ jobs:
         run: npm run build
         env:
           # Set to "true" when using a custom domain
-          CUSTOM_DOMAIN: "false"
-          NEXT_PUBLIC_CUSTOM_DOMAIN: "false"
+          CUSTOM_DOMAIN: "true"
+          NEXT_PUBLIC_CUSTOM_DOMAIN: "true"
           NEXT_PUBLIC_FORMEASY_MEALPREP: ${{ secrets.NEXT_PUBLIC_FORMEASY_MEALPREP }}
           NEXT_PUBLIC_FORMEASY_EVENTS: ${{ secrets.NEXT_PUBLIC_FORMEASY_EVENTS }}
 
