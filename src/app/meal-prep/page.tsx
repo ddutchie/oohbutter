@@ -40,7 +40,7 @@ const packages = [
 const howItWorks = [
   { step: "01", title: "Choose a package", body: "Pick one of our weekly packages or request a custom plan." },
   { step: "02", title: "Tell us about you", body: "Share any dietary preferences, allergies, or goals." },
-  { step: "03", title: "We cook", body: "Imke and Megan prepare everything fresh each week." },
+  { step: "03", title: "We cook", body: "Imke prepares everything fresh each week." },
   { step: "04", title: "You enjoy", body: "Collect or receive your meals every week. Open fridge. Eat well." },
 ];
 
@@ -59,8 +59,8 @@ export default function MealPrepPage() {
             Meal Prep
           </h1>
           <p className="font-[family-name:var(--font-advent-pro)] text-[#1a1a1a] text-xl leading-relaxed max-w-xl">
-            Fresh, weekly packages cooked by Imke and Megan — so you can eat
-            well without the effort.
+            Fresh, weekly packages cooked by Imke — so you can eat well without
+            the effort.
           </p>
         </div>
       </section>

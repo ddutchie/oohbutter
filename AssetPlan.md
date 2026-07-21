@@ -21,76 +21,43 @@ placeholders in the site. Once you have the files ready, drop them into
 | | |
 |---|---|
 | **Filename** | `public/images/imke-portrait.jpg` |
-| **Used on** | About page — large chef profile |
+| **Used on** | About page & Home page — chef profile |
 | **Aspect ratio** | 4:5 (portrait) |
 | **Min resolution** | 800 × 1000 px |
 | **Notes** | Full or half-body shot. Clean background works best against the butter-yellow section. |
 
 ---
 
-### 2. Megan Lightfoot — main portrait
-| | |
-|---|---|
-| **Filename** | `public/images/megan-portrait.jpg` |
-| **Used on** | About page — large chef profile |
-| **Aspect ratio** | 4:5 (portrait) |
-| **Min resolution** | 800 × 1000 px |
-| **Notes** | Same framing as Imke's portrait for visual consistency. |
-
----
-
-### 3. Imke Bekker — homepage teaser portrait
-| | |
-|---|---|
-| **Filename** | `public/images/imke-portrait-sm.jpg` |
-| **Used on** | Home page — "Meet the team" two-up grid |
-| **Aspect ratio** | 3:4 (portrait) |
-| **Min resolution** | 500 × 667 px |
-| **Notes** | Can be a crop of `imke-portrait.jpg` if you don't have a separate shot. |
-
----
-
-### 4. Megan Lightfoot — homepage teaser portrait
-| | |
-|---|---|
-| **Filename** | `public/images/megan-portrait-sm.jpg` |
-| **Used on** | Home page — "Meet the team" two-up grid |
-| **Aspect ratio** | 3:4 (portrait) |
-| **Min resolution** | 500 × 667 px |
-| **Notes** | Can be a crop of `megan-portrait.jpg`. |
-
----
-
-### 5. Meal Prep — feature photo
+### 2. Meal Prep — feature photo
 | | |
 |---|---|
 | **Filename** | `public/images/meal-prep-feature.jpg` |
 | **Used on** | Home page — Meal Prep service card (top image) |
 | **Aspect ratio** | 4:3 (landscape) |
 | **Min resolution** | 900 × 675 px |
-| **Notes** | A shot of prepped containers, fresh ingredients laid out, or Imke/Megan in action. Colourful and appetising. |
+| **Notes** | A shot of prepped containers, fresh ingredients laid out, or Imke in action. Colourful and appetising. |
 
 ---
 
-### 6. Events & Catering — feature photo
+### 3. Events & Catering — feature photo
 | | |
 |---|---|
 | **Filename** | `public/images/events-feature.jpg` |
 | **Used on** | Home page — Events & Catering service card (top image) |
 | **Aspect ratio** | 4:3 (landscape) |
 | **Min resolution** | 900 × 675 px |
-| **Notes** | A styled table spread, plated dishes at an event, or the chefs catering. Should feel elevated and social. |
+| **Notes** | A styled table spread, plated dishes at an event, or catering setup. Should feel elevated and social. |
 
 ---
 
-### 7. Events — editorial / "Why OohButter" photo
+### 4. Events — editorial / "Why OohButter" photo
 | | |
 |---|---|
 | **Filename** | `public/images/events-editorial.jpg` |
 | **Used on** | Events page — "More than just catering" section |
 | **Aspect ratio** | 1:1 (square) |
 | **Min resolution** | 800 × 800 px |
-| **Notes** | Behind-the-scenes or mood shot — chefs plating, a beautifully set table, or a detail (hands, food close-up). |
+| **Notes** | Behind-the-scenes or mood shot — plating, a beautifully set table, or a detail (hands, food close-up). |
 
 ---
 
@@ -113,4 +80,4 @@ Based on the brand guide, aim for:
 - **Natural light** where possible
 - **Warm tones** — the brand palette is butter yellows, earth greens, soft blues
 - **Honest and unfussy** — food that looks real and delicious, not overly styled
-- **People** — shots of Imke and Megan cooking, plating or smiling land better than pure food-only shots
+- **People** — shots of Imke cooking, plating or smiling land better than pure food-only shots

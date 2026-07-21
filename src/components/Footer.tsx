@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="flex flex-col gap-4">
           <Logo size="md" variant="light" />
           <p className="font-[family-name:var(--font-advent-pro)] text-[#F2D06B]/80 text-sm leading-relaxed max-w-xs">
-            Two chefs. Real food. Made with love and a whole lot of butter.
+            Chef-crafted. Real food. Made with love and a whole lot of butter.
           </p>
         </div>
 

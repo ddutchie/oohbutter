@@ -20,7 +20,7 @@ export default function HomePage() {
         <div className="relative z-10 flex flex-col items-center gap-8 max-w-4xl">
           <Logo size="lg" variant="light" />
           <p className="font-[family-name:var(--font-advent-pro)] text-[#F2D06B]/90 text-xl md:text-2xl max-w-2xl leading-relaxed">
-            Two chefs. Real food. Weekly meal prep and bespoke event catering —
+            Chef-crafted. Real food. Weekly meal prep and bespoke event catering —
             made with love and a whole lot of butter.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
@@ -137,42 +137,32 @@ export default function HomePage() {
         <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
           <div>
             <p className="font-[family-name:var(--font-advent-pro)] font-600 uppercase tracking-widest text-xs text-[#3D4EC6] mb-4">
-              The team
+              Behind the food
             </p>
             <h2 className="font-[family-name:var(--font-alfa-slab)] text-[#3D4EC6] text-4xl md:text-5xl mb-6 leading-tight">
-              Imke & Megan
+              Imke Bekker
             </h2>
             <p className="font-[family-name:var(--font-advent-pro)] text-[#1a1a1a] text-lg leading-relaxed mb-8 max-w-md">
-              Founded by Imke Bekker and brought to life with Sous Chef Megan
-              Lightfoot — OohButter is a small team that believes food should
-              be delicious, honest, and a little bit indulgent.
+              Founded and led by Imke Bekker — OohButter believes food should be
+              delicious, honest, and a little bit indulgent.
             </p>
             <Link
               href="/about"
               className="inline-block bg-[#3D4EC6] text-[#F2D06B] font-[family-name:var(--font-advent-pro)] font-700 uppercase tracking-widest text-sm px-8 py-4 rounded-full hover:bg-[#1a1a1a] transition-colors"
             >
-              Meet the chefs
+              Meet Imke
             </Link>
           </div>
 
-          {/* Chef portraits */}
-          <div className="grid grid-cols-2 gap-4">
-            <div className="rounded-2xl aspect-[3/4] relative overflow-hidden">
+          {/* Chef portrait */}
+          <div className="max-w-md mx-auto md:max-w-none w-full">
+            <div className="rounded-3xl aspect-[4/5] relative overflow-hidden shadow-lg">
               <Image
                 src={`${basePath}/images/optimised/imke_portrait.webp`}
-                  alt="Imke Bekker — chef and co-founder of OohButter"
+                alt="Imke Bekker — founder and head chef of OohButter"
                 fill
                 className="object-cover object-top"
-                sizes="(max-width: 768px) 50vw, 25vw"
-              />
-            </div>
-            <div className="rounded-2xl aspect-[3/4] relative overflow-hidden mt-8">
-              <Image
-                src={`${basePath}/images/optimised/megan_portrait.webp`}
-                  alt="Megan Lightfoot — chef and co-founder of OohButter"
-                fill
-                className="object-cover object-top"
-                sizes="(max-width: 768px) 50vw, 25vw"
+                sizes="(max-width: 768px) 100vw, 50vw"
               />
             </div>
           </div>

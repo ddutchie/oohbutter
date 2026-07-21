@@ -41,9 +41,8 @@ export default function AboutPage() {
             The people behind the food.
           </h1>
           <p className="font-[family-name:var(--font-advent-pro)] text-[#1a1a1a]/60 text-xl leading-relaxed max-w-xl">
-            OohButter is founded and led by Imke Bekker, with Sous Chef Megan
-            Lightfoot bringing it all to life in the kitchen. Small team.
-            Big flavour.
+            OohButter is founded and led by Imke Bekker. Dedicated to quality,
+            small batch cooking, and big flavour.
           </p>
         </div>
       </section>
@@ -91,47 +90,6 @@ export default function AboutPage() {
               </p>
             </div>
           </div>
-
-          {/* Megan */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
-            <div className="md:order-2">
-              <div className="rounded-3xl aspect-[4/5] relative overflow-hidden">
-                <Image
-                  src={`${basePath}/images/optimised/megan_portrait.webp`}
-                  alt="Megan Lightfoot — Sous Chef at OohButter"
-                  fill
-                  className="object-cover object-top"
-                  sizes="(max-width: 768px) 100vw, 50vw"
-                />
-              </div>
-            </div>
-            <div className="md:order-1">
-              <p className="font-[family-name:var(--font-advent-pro)] font-600 uppercase tracking-widest text-xs text-[#3D4EC6] mb-4">
-                Sous Chef
-              </p>
-              <h2 className="font-[family-name:var(--font-alfa-slab)] text-[#3D4EC6] text-4xl md:text-5xl mb-6 leading-tight">
-                Megan Lightfoot
-              </h2>
-              <p className="font-[family-name:var(--font-advent-pro)] text-[#1a1a1a] text-lg leading-relaxed mb-4">
-                Megan grew up with food at the centre of everything — and it
-                shows. Now studying Culinary Management at George Brown
-                Polytechnic, she brings both formal training and a lifelong
-                instinct for hospitality to every dish she prepares.
-              </p>
-              <p className="font-[family-name:var(--font-advent-pro)] text-[#1a1a1a]/70 text-base leading-relaxed mb-4">
-                Her background is impressively varied. From high-volume bistro
-                kitchens to life as a flight attendant — where multicultural
-                communication and staying calm under pressure are non-negotiable
-                — Megan has learned to adapt, perform and elevate the experience
-                around her wherever she goes.
-              </p>
-              <p className="font-[family-name:var(--font-advent-pro)] text-[#1a1a1a]/70 text-base leading-relaxed">
-                She approaches cooking like an art form — curious, precise and
-                always looking for ways to make the next dish a little better
-                than the last.
-              </p>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -142,21 +100,19 @@ export default function AboutPage() {
             Our story
           </p>
           <h2 className="font-[family-name:var(--font-alfa-slab)] text-[#F2D06B] text-4xl md:text-5xl mb-8 leading-tight">
-            Two chefs, one big idea.
+            How it all started.
           </h2>
           <p className="font-[family-name:var(--font-advent-pro)] text-white/80 text-lg leading-relaxed mb-6">
-            OohButter started the way most good things do — over a meal. Imke
-            and Megan had been cooking side by side before they decided to make
-            it official.
+            OohButter started with a simple passion for creating honest,
+            beautiful food that brings people together.
           </p>
           <p className="font-[family-name:var(--font-advent-pro)] text-white/80 text-lg leading-relaxed mb-6">
-            The name came naturally. It&apos;s what someone said the first time
-            they tasted one of Megan&apos;s sauces. It stuck.
+            The name came naturally — inspired by that exact moment when rich,
+            velvety butter turns a good dish into something unforgettable.
           </p>
           <p className="font-[family-name:var(--font-advent-pro)] text-white/80 text-lg leading-relaxed">
             Today, OohButter serves Toronto with weekly meal prep and bespoke
-            event catering. The team is small by design — because that&apos;s
-            how you keep the quality high and the experience personal.
+            event catering. Quality is kept high and the experience personal.
           </p>
         </div>
       </section>

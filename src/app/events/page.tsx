@@ -130,7 +130,7 @@ export default function EventsPage() {
             <ul className="flex flex-col gap-6">
               {[
                 ["Bespoke menus", "Every event gets a menu designed from scratch around your brief, guests and vibe."],
-                ["Two-chef team", "Imke and Megan work every event together — no outsourcing, no surprises."],
+                ["Chef-led service", "Imke oversees and prepares every event personally — no outsourcing, no surprises."],
                 ["Honest ingredients", "Seasonal, local produce where possible. Real food, not factory food."],
                 ["White-glove service", "From planning to plating, we handle every detail with care."],
               ].map(([title, body]) => (
