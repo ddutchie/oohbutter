@@ -1,15 +1,25 @@
 @import "tailwindcss";
 
 @theme inline {
-  /* Ooh Butter brand foundations (Figma Book Design, Dec 2026):
-     blue and gold grounded by warm neutrals */
-  --color-butter-blue: #2e2fd0;
-  --color-butter-gold: #f2b705;
-  --color-cream: #fff6e3;
-  --color-oat: #f3e9d2;
-  --color-tomato: #d94f30;
-  --color-pistachio: #7a9a4e;
-  --color-charcoal: #26221c;
+  /* Ooh Butter brand foundations — exact values from Figma Book Design
+     (02 · Color, "Ooh Butter! Web Colours" + illustration palette):
+     lead with cream and blue, lemon for lift, red/pink/sage sparingly.
+     Text anchor is deep olive; bright hues are fills/accents, not text. */
+  --color-butter-blue: #3866a5;   /* web primary */
+  --color-sky: #94bfea;           /* light fills / stripes */
+  --color-butter-gold: #f6cc55;   /* Lemon highlight */
+  --color-lemon: #f6cc55;
+  --color-cream: #fbf3d6;         /* Brush cream foundation */
+  --color-oat: #e8dcc6;
+  --color-tomato: #e7472e;        /* small bursts */
+  --color-petal: #ed9c9f;         /* soft contrast */
+  --color-sage: #cfe7cd;          /* calm surfaces */
+  --color-pistachio: #627331;     /* Olive, botanical accents */
+  --color-olive: #627331;
+  --color-deep-olive: #344321;    /* text / contrast anchor */
+  --color-charcoal: #344321;      /* alias: body text is deep olive, not charcoal */
+  --color-logo-blue: #2b2fd6;     /* logo artwork only */
+  --color-logo-gold: #f2c500;     /* logo artwork only */
 
   --font-display: var(--font-give-you-glory);
   --font-body: var(--font-poppins);
@@ -22,15 +32,18 @@ body {
   color: var(--color-charcoal);
   font-family: var(--font-poppins), sans-serif;
   font-weight: 300;
+  line-height: 1.6; /* Poppins Light body: 160% per 03 · Typography */
 }
 
-/* Blue-and-cream painted stripe — section breaks only, never under body text.
-   Placeholder for Jana's pattern assets (lemon & blue / aperitif table). */
+/* Sky-and-cream painted stripe (Sky blue is the stripe/surface colour) —
+   section breaks only, never under body text (04 · Pattern & illustration).
+   Placeholder for Jana's pattern assets (lemon & blue / aperitif table),
+   which could not be downloaded: Figma MCP View-seat limit reached. */
 .stripe-break {
   height: 18px;
   background: repeating-linear-gradient(
     90deg,
-    var(--color-butter-blue) 0 14px,
+    var(--color-sky) 0 14px,
     var(--color-cream) 14px 28px
   );
   opacity: 0.85;

@@ -1,21 +1,36 @@
+import Image from "next/image";
+import basePath from "@/lib/basePath";
+
 /**
- * OOH Butter! wordmark, set in type until Jana's logo files are supplied.
- * Swap this component for the real logo asset when available.
+ * OOH Butter! flat wordmark — Jana's real artwork, exported from the
+ * Figma Book Design file (01 · Logo & marks, "Flat wordmark · Existing
+ * vectors", node 544:158) on 13 Dec 2026. Preserve proportions and
+ * original colours; do not recolour or stretch.
  */
 export default function Logo({ size = "sm" }: { size?: "sm" | "lg" }) {
-  const cls = size === "lg" ? "text-6xl md:text-7xl" : "text-2xl md:text-3xl";
+  const cls = (size === "lg" ? "h-24 md:h-28 w-auto" : "h-11 md:h-12 w-auto") + " mix-blend-multiply";
   return (
-    <span className={`font-display leading-none whitespace-nowrap ${cls}`} aria-label="Ooh Butter!">
-      <span className="text-butter-blue">OOH</span>{" "}
-      <span className="text-butter-gold">Butter!</span>
-    </span>
+    <Image
+      src={`${basePath}/images/brand/ooh-butter-wordmark.png`}
+      alt="Ooh Butter!"
+      width={460}
+      height={307}
+      className={cls}
+      priority
+    />
   );
 }
 
+/**
+ * OB! compact brand mark. Still a type-set placeholder: the real
+ * monogram asset could not be downloaded (Figma MCP View-seat tool
+ * limit reached 13 Dec 2026). Colours are the logo gold/blue.
+ * Swap for Jana's OB! artwork when available.
+ */
 export function ObBadge({ className = "" }: { className?: string }) {
   return (
     <span
-      className={`inline-flex items-center justify-center rounded-full bg-butter-gold text-butter-blue font-display ${className}`}
+      className={`inline-flex items-center justify-center rounded-full bg-logo-gold text-logo-blue font-display ${className}`}
       aria-hidden="true"
     >
       OB!

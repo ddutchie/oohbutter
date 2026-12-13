@@ -3,7 +3,7 @@ import Link from "next/link";
 import basePath from "@/lib/basePath";
 import { posts, tables } from "@/lib/posts";
 import NewsletterForm from "@/components/NewsletterForm";
-import { ObBadge } from "@/components/Logo";
+import Logo, { ObBadge } from "@/components/Logo";
 
 export default function Home() {
   return (
@@ -11,7 +11,7 @@ export default function Home() {
       {/* Hero */}
       <section className="max-w-6xl mx-auto px-6 pt-14 pb-16 grid md:grid-cols-2 gap-12 items-center">
         <div>
-          <h1 className="font-display text-6xl md:text-7xl text-butter-blue leading-tight">
+          <h1 className="font-display text-6xl md:text-7xl text-butter-blue leading-[0.92]">
             Good food.<br />Brighter days.
           </h1>
           <p className="mt-6 text-lg leading-relaxed">
@@ -60,7 +60,7 @@ export default function Home() {
           concept of a &ldquo;recommended amount&rdquo; has never quite
           applied in my kitchen.
         </p>
-        <p className="font-display text-4xl text-tomato mt-10">
+        <p className="font-display text-4xl text-tomato mt-10 leading-[1.2]">
           &ldquo;Butter adds richness, warmth, and joy.&rdquo;
         </p>
       </section>
@@ -70,7 +70,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-14 items-center">
           <div className="bg-butter-gold rounded-[2rem] p-10 md:p-14 text-center rotate-[-1deg]">
             {/* Cover placeholder until Jana's cover file is supplied */}
-            <p className="font-display text-4xl text-butter-blue">OOH <span className="text-cream">Butter!</span></p>
+            <div className="flex justify-center"><Logo size="lg" /></div>
             <h3 className="font-display text-6xl mt-6 leading-tight">The art<br />of hosting</h3>
             <p className="tracking-[0.25em] text-xs font-semibold mt-6">SIMPLE PLEASURES<br />MADE TO SHARE</p>
             <p className="mt-8 text-sm font-medium">Vol 1 · Coming soon</p>
@@ -126,9 +126,9 @@ export default function Home() {
         <p className="mt-3 text-lg">Every post belongs to a table. Start with the gathering you want to have; the menu will follow.</p>
         <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-5 mt-10">
           {tables.map((t) => (
-            <Link key={t.name} href="/journal" className={`${t.colour} rounded-3xl p-6 text-cream min-h-44 flex flex-col justify-end hover:-translate-y-1 transition-transform`}>
+            <Link key={t.name} href="/journal" className={`${t.colour} ${"ink" in t ? t.ink : "text-cream"} rounded-3xl p-6 min-h-44 flex flex-col justify-end hover:-translate-y-1 transition-transform`}>
               <span className="font-display text-3xl leading-tight">{t.name}</span>
-              <span className="text-sm mt-2 text-cream/90">{t.sell}</span>
+              <span className="text-sm mt-2 opacity-90">{t.sell}</span>
             </Link>
           ))}
         </div>
