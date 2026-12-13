@@ -9,7 +9,10 @@
        Tomato      #E7472E  lively highlights (sparingly)
        Olive       #627331  botanical accents
        Petal pink  #ED9C9F  soft accents / surfaces
-       Brush cream #FBF3D6  warm foundations (page ground)
+       Brush cream #FBF3D6  palette swatch; page ground uses the logo
+                            artwork background #FFF8E8 (sampled from
+                            ooh-butter-wordmark.png) so the logo sits
+                            seamlessly — Imke's request, 13 Dec 2026
        Deep olive  #344321  text / contrast anchor (headings + body)
      Tested pairings only for text: deep olive on cream / sky / lemon /
      petal; cream on olive; cream on tomato for large text only.
@@ -20,7 +23,7 @@
   --color-tomato: #e7472e;
   --color-olive: #627331;
   --color-petal: #ed9c9f;
-  --color-cream: #fbf3d6;
+  --color-cream: #fff8e8; /* logo artwork background, sampled 13 Dec 2026 */
   --color-deep-olive: #344321;
   --color-logo-blue: #2b2fd6; /* logo artwork only */
   --color-logo-gold: #f2c500; /* logo artwork only */

@@ -14,7 +14,7 @@ const links = [
 export default function Navbar() {
   const [open, setOpen] = useState(false);
   return (
-    <header className="bg-cream/95 backdrop-blur sticky top-0 z-50 border-b border-deep-olive/15">
+    <header className="bg-cream sticky top-0 z-50 border-b border-deep-olive/15">
       <div className="max-w-6xl mx-auto px-6 flex items-center justify-between h-20">
         <Link href="/" aria-label="Ooh Butter home">
           <Logo />

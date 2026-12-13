@@ -8,7 +8,10 @@ import basePath from "@/lib/basePath";
  * original colours; do not recolour or stretch.
  */
 export default function Logo({ size = "sm" }: { size?: "sm" | "lg" }) {
-  const cls = (size === "lg" ? "h-24 md:h-28 w-auto" : "h-11 md:h-12 w-auto") + " mix-blend-multiply";
+  // Nav/footer sit on the logo-background cream (#FFF8E8), so no blend
+  // is needed there — the artwork ground matches exactly. The large
+  // cover-block logo sits on lemon, where multiply drops the cream box.
+  const cls = size === "lg" ? "h-24 md:h-28 w-auto mix-blend-multiply" : "h-11 md:h-12 w-auto";
   return (
     <Image
       src={`${basePath}/images/brand/ooh-butter-wordmark.png`}
