@@ -7,11 +7,11 @@ import { useState } from "react";
  * friendly note. Wire to the chosen platform (Substack/Mailchimp/ConvertKit)
  * once Imke decides; see platform plan open questions.
  */
-export default function NewsletterForm({ dark = true }: { dark?: boolean }) {
+export default function NewsletterForm() {
   const [done, setDone] = useState(false);
   if (done) {
     return (
-      <p className={`font-display text-3xl ${dark ? "text-butter-gold" : "text-butter-blue"}`}>
+      <p className="font-display text-3xl text-deep-olive">
         Your seat is saved — see you at the table.
       </p>
     );
@@ -29,11 +29,11 @@ export default function NewsletterForm({ dark = true }: { dark?: boolean }) {
         required
         placeholder="Your email address"
         aria-label="Email address"
-        className="flex-1 rounded-full px-5 py-3 text-charcoal bg-white/95 outline-none focus:ring-2 focus:ring-butter-gold"
+        className="flex-1 rounded-full px-5 py-3 text-deep-olive bg-white/95 outline-none focus:ring-2 focus:ring-olive"
       />
       <button
         type="submit"
-        className="rounded-full px-6 py-3 font-semibold whitespace-nowrap bg-butter-gold text-charcoal hover:bg-cream transition-colors"
+        className="rounded-full px-6 py-3 font-semibold whitespace-nowrap bg-lemon text-deep-olive hover:bg-cream transition-colors"
       >
         Save me a seat
       </button>

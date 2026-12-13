@@ -6,9 +6,9 @@ export default function RedirectPage() {
     <>
       <meta httpEquiv="refresh" content="0; url=/" />
       <section className="max-w-2xl mx-auto px-6 py-24 text-center">
-        <h1 className="font-display text-5xl text-butter-blue">This table has moved.</h1>
+        <h1 className="font-display text-5xl text-deep-olive">This table has moved.</h1>
         <p className="mt-4 text-lg">Ooh Butter is now a journal of complete tables and calm hosting.</p>
-        <Link href="/" className="inline-block mt-7 bg-butter-blue text-cream font-semibold px-7 py-3.5 rounded-full">
+        <Link href="/" className="inline-block mt-7 bg-lemon text-deep-olive font-semibold px-7 py-3.5 rounded-full">
           Continue →
         </Link>
       </section>

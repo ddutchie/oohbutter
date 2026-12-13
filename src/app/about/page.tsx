@@ -16,7 +16,7 @@ export default function About() {
       />
       <div>
         <p className="text-xs font-semibold tracking-[0.25em] text-tomato uppercase">West Africa · South Africa · Canada</p>
-        <h1 className="font-display text-6xl text-butter-blue mt-3">Hello, I&apos;m Imke.</h1>
+        <h1 className="font-display text-6xl text-deep-olive mt-3">Hello, I&apos;m Imke.</h1>
         <div className="mt-6 space-y-5 text-lg leading-relaxed">
           <p>
             I love to eat, but even more than that, I love putting on an
@@ -41,7 +41,7 @@ export default function About() {
             &ldquo;Butter adds richness, warmth, and joy.&rdquo;
           </p>
         </div>
-        <Link href="/journal" className="inline-block mt-8 bg-butter-blue text-cream font-semibold px-7 py-3.5 rounded-full hover:bg-butter-gold hover:text-charcoal transition-colors">
+        <Link href="/journal" className="inline-block mt-8 bg-lemon text-deep-olive font-semibold px-7 py-3.5 rounded-full hover:bg-olive hover:text-cream transition-colors">
           Read the journal
         </Link>
       </div>

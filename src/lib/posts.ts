@@ -143,9 +143,9 @@ export const posts: Post[] = [
 ];
 
 export const tables = [
-  { name: "The Brunch Table", sell: "Scones still warm, terrine sliced thick, coffee that keeps coming", colour: "bg-pistachio" },
-  { name: "Mediterranean Lunch", sell: "Smoky dips, warm bread, everything torn, dipped, shared", colour: "bg-butter-blue" },
-  { name: "The Greek Table", sell: "Lemon, garlic, oregano, and feta in slabs, never crumbs", colour: "bg-sky", ink: "text-deep-olive" },
+  { name: "The Brunch Table", sell: "Scones still warm, terrine sliced thick, coffee that keeps coming", colour: "bg-petal", ink: "text-deep-olive" },
+  { name: "Mediterranean Lunch", sell: "Smoky dips, warm bread, everything torn, dipped, shared", colour: "bg-sky", ink: "text-deep-olive" },
+  { name: "The Greek Table", sell: "Lemon, garlic, oregano, and feta in slabs, never crumbs", colour: "bg-lemon", ink: "text-deep-olive" },
   { name: "Moroccan Table", sell: "Slow lamb, warm spices, couscous to catch every sauce", colour: "bg-tomato" },
-  { name: "Party Food", sell: "Crostini, seed crackers, and a table that grazes all evening", colour: "bg-lemon", ink: "text-deep-olive" },
+  { name: "Party Food", sell: "Crostini, seed crackers, and a table that grazes all evening", colour: "bg-olive" },
 ];

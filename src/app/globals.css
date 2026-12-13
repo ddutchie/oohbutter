@@ -1,25 +1,29 @@
 @import "tailwindcss";
 
 @theme inline {
-  /* Ooh Butter brand foundations — exact values from Figma Book Design
-     (02 · Color, "Ooh Butter! Web Colours" + illustration palette):
-     lead with cream and blue, lemon for lift, red/pink/sage sparingly.
-     Text anchor is deep olive; bright hues are fills/accents, not text. */
-  --color-butter-blue: #3866a5;   /* web primary */
-  --color-sky: #94bfea;           /* light fills / stripes */
-  --color-butter-gold: #f6cc55;   /* Lemon highlight */
+  /* Ooh Butter preferred palette — Imke's selection from Figma Book Design
+     02 · Color ("Sun-washed color. A painterly touch."), confirmed
+     13 Dec 2026. Focus on these seven colours:
+       Sky blue    #94BFEA  stripes / surfaces
+       Lemon       #F6CC55  sunny accents (buttons)
+       Tomato      #E7472E  lively highlights (sparingly)
+       Olive       #627331  botanical accents
+       Petal pink  #ED9C9F  soft accents / surfaces
+       Brush cream #FBF3D6  warm foundations (page ground)
+       Deep olive  #344321  text / contrast anchor (headings + body)
+     Tested pairings only for text: deep olive on cream / sky / lemon /
+     petal; cream on olive; cream on tomato for large text only.
+     Butter blue #3866A5 is intentionally NOT a site colour — the logo
+     artwork keeps its own blue/gold (below, artwork only). */
+  --color-sky: #94bfea;
   --color-lemon: #f6cc55;
-  --color-cream: #fbf3d6;         /* Brush cream foundation */
-  --color-oat: #e8dcc6;
-  --color-tomato: #e7472e;        /* small bursts */
-  --color-petal: #ed9c9f;         /* soft contrast */
-  --color-sage: #cfe7cd;          /* calm surfaces */
-  --color-pistachio: #627331;     /* Olive, botanical accents */
+  --color-tomato: #e7472e;
   --color-olive: #627331;
-  --color-deep-olive: #344321;    /* text / contrast anchor */
-  --color-charcoal: #344321;      /* alias: body text is deep olive, not charcoal */
-  --color-logo-blue: #2b2fd6;     /* logo artwork only */
-  --color-logo-gold: #f2c500;     /* logo artwork only */
+  --color-petal: #ed9c9f;
+  --color-cream: #fbf3d6;
+  --color-deep-olive: #344321;
+  --color-logo-blue: #2b2fd6; /* logo artwork only */
+  --color-logo-gold: #f2c500; /* logo artwork only */
 
   --font-display: var(--font-give-you-glory);
   --font-body: var(--font-poppins);
@@ -29,7 +33,7 @@ html { scroll-behavior: smooth; }
 
 body {
   background: var(--color-cream);
-  color: var(--color-charcoal);
+  color: var(--color-deep-olive);
   font-family: var(--font-poppins), sans-serif;
   font-weight: 300;
   line-height: 1.6; /* Poppins Light body: 160% per 03 · Typography */
@@ -52,7 +56,7 @@ body {
   height: 10px;
   background: repeating-linear-gradient(
     90deg,
-    var(--color-butter-gold) 0 18px,
+    var(--color-lemon) 0 18px,
     var(--color-cream) 18px 36px
   );
 }
