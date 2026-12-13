@@ -4,6 +4,7 @@ import basePath from "@/lib/basePath";
 import { posts, teaserTables, categories } from "@/lib/posts";
 import NewsletterForm from "@/components/NewsletterForm";
 import Logo, { ObBadge } from "@/components/Logo";
+import { StripePanel, PatternTile } from "@/components/Illustration";
 
 export default function Home() {
   return (
@@ -31,8 +32,8 @@ export default function Home() {
           </div>
         </div>
         <div className="relative">
-          {/* Pattern edge placeholder: Jana's lemon & blue pattern slots in here */}
-          <div className="absolute -inset-3 rounded-[2rem] bg-lemon/40 rotate-1" aria-hidden="true" />
+          {/* Jana's stripe pattern panel peeking out behind the photo */}
+          <StripePanel variant="tomato" className="absolute -right-4 -bottom-6 w-36 md:w-44 rounded-2xl rotate-3 shadow-md" />
           <Image
             src={`${basePath}/images/journal/table-hero.webp`}
             alt="A long table set for a harvest lunch — focaccia, dips, salads and a whole chicken, lemons scattered down the middle."
@@ -45,7 +46,9 @@ export default function Home() {
       <div className="stripe-break" />
 
       {/* Welcome */}
-      <section className="max-w-3xl mx-auto px-6 py-20 text-center">
+      <section className="max-w-6xl mx-auto px-6 py-20 grid md:grid-cols-[1fr_auto_1fr] gap-10 items-center">
+        <StripePanel variant="lemon" className="hidden lg:block w-44 justify-self-start rounded-2xl -rotate-2 shadow-sm" />
+        <div className="max-w-3xl text-center">
         <h2 className="font-display text-5xl text-deep-olive">Hosting, without the panic.</h2>
         <p className="mt-6 text-lg leading-relaxed">
           Most cookbooks hand you recipes and leave you alone with the timing.
@@ -63,6 +66,8 @@ export default function Home() {
         <p className="font-display text-4xl text-tomato mt-10 leading-[1.2]">
           &ldquo;Butter adds richness, warmth, and joy.&rdquo;
         </p>
+        </div>
+        <StripePanel variant="tomato" className="hidden lg:block w-44 justify-self-end rounded-2xl rotate-2 shadow-sm" />
       </section>
 
       {/* The book */}
@@ -127,9 +132,16 @@ export default function Home() {
         <p className="mt-3 text-lg">New recipes that aren&apos;t in the book, rituals that make hosting calm, and whatever the season is asking for. Pick a mood; dinner will follow.</p>
         <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-5 mt-10">
           {categories.map((c) => (
-            <Link key={c.slug} href={`/journal#${c.slug}`} className={`${c.colour} ${c.ink} rounded-3xl p-6 min-h-44 flex flex-col justify-end hover:-translate-y-1 transition-transform`}>
-              <span className="font-display text-3xl leading-tight">{c.name}</span>
-              <span className="text-sm mt-2 opacity-90">{c.sell}</span>
+            <Link key={c.slug} href={`/journal#${c.slug}`} className={`${c.colour} ${c.ink} rounded-3xl overflow-hidden min-h-44 flex flex-col hover:-translate-y-1 transition-transform`}>
+              {c.slug === "from-my-kitchen" && <StripePanel variant="lemon" className="h-20 w-full object-cover object-center" />}
+              {c.slug === "hosting-rituals" && <PatternTile name="blue-stripes" className="h-20 w-full object-cover object-center" />}
+              {c.slug === "pantry-staples" && <PatternTile name="lemon-stripes" className="h-20 w-full object-cover object-center" />}
+              {c.slug === "seasonal-tables" && <PatternTile name="tomato-gingham" className="h-20 w-full object-cover object-center" />}
+              {c.slug === "sweet-things" && <StripePanel variant="tomato" className="h-20 w-full object-cover object-center" />}
+              <span className="p-6 flex flex-col justify-end flex-1">
+                <span className="font-display text-3xl leading-tight">{c.name}</span>
+                <span className="text-sm mt-2 opacity-90">{c.sell}</span>
+              </span>
             </Link>
           ))}
         </div>
@@ -168,6 +180,7 @@ export default function Home() {
 
       {/* Work with me */}
       <section className="max-w-3xl mx-auto px-6 py-20 text-center">
+        <PatternTile name="tomato-gingham" className="w-24 h-24 object-cover rounded-2xl rotate-2 shadow-sm mx-auto mb-8" />
         <h2 className="font-display text-5xl text-deep-olive">Work with me</h2>
         <p className="mt-5 text-lg leading-relaxed">
           I teach, and occasionally I cook for other people&apos;s tables —
@@ -182,7 +195,11 @@ export default function Home() {
       {/* Newsletter */}
       <section id="join-the-table" className="bg-sky text-deep-olive py-20">
         <div className="max-w-3xl mx-auto px-6 text-center flex flex-col items-center">
-          <ObBadge className="w-16 h-16 text-3xl" />
+          <div className="flex items-center gap-6">
+            <PatternTile name="lemon-stripes" className="hidden sm:block w-20 h-20 object-cover rounded-2xl -rotate-3 shadow-sm" />
+            <ObBadge className="w-16 h-16 text-3xl" />
+            <PatternTile name="blue-stripes" className="hidden sm:block w-20 h-20 object-cover rounded-2xl rotate-3 shadow-sm" />
+          </div>
           <h2 className="font-display text-6xl text-deep-olive mt-6">Join the table</h2>
           <p className="mt-4 text-lg max-w-xl">
             One letter a week: the new journal post, what I&apos;m cooking,

@@ -1,10 +1,11 @@
 import Link from "next/link";
 import Logo, { ObBadge } from "./Logo";
+import { IllustrationStrip } from "./Illustration";
 
 export default function Footer() {
   return (
     <footer className="bg-cream">
-      <div className="stripe-break" />
+      <IllustrationStrip />
       <div className="max-w-6xl mx-auto px-6 py-14 flex flex-col md:flex-row gap-10 md:items-start md:justify-between">
         <div>
           <Logo />

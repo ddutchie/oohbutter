@@ -1,12 +1,14 @@
 import Image from "next/image";
 import Link from "next/link";
 import basePath from "@/lib/basePath";
+import { StripePanel } from "@/components/Illustration";
 
 export const metadata = { title: "About Imke — Ooh Butter!" };
 
 export default function About() {
   return (
     <section className="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-14 items-start">
+      <div>
       <Image
         src={`${basePath}/images/optimised/imke_portrait.webp`}
         alt="Imke Bekker, founder and head chef of Ooh Butter"
@@ -14,6 +16,8 @@ export default function About() {
         className="rounded-[2rem] object-cover w-full max-h-[640px]"
         priority
       />
+      <StripePanel variant="tomato" className="w-40 rounded-2xl rotate-2 shadow-sm mt-8 ml-auto" />
+      </div>
       <div>
         <p className="text-xs font-semibold tracking-[0.25em] text-tomato uppercase">West Africa · South Africa · Canada</p>
         <h1 className="font-display text-6xl text-deep-olive mt-3">Hello, I&apos;m Imke.</h1>
