@@ -68,7 +68,7 @@ export default function Home() {
       {/* The book */}
       <section id="the-book" className="bg-petal/35 py-20">
         <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-14 items-center">
-          <div className="bg-lemon rounded-[2rem] p-10 md:p-14 text-center rotate-[-1deg]">
+          <div className="bg-cream border-[10px] border-lemon rounded-[2rem] p-10 md:p-14 text-center rotate-[-1deg]">
             {/* Cover placeholder until Jana's cover file is supplied */}
             <div className="flex justify-center"><Logo size="lg" /></div>
             <h3 className="font-display text-6xl mt-6 leading-tight">The art<br />of hosting</h3>

@@ -10,8 +10,9 @@ import basePath from "@/lib/basePath";
 export default function Logo({ size = "sm" }: { size?: "sm" | "lg" }) {
   // Nav/footer sit on the logo-background cream (#FFF8E8), so the PNG's
   // cream ground matches exactly there. The large cover-block logo sits
-  // on lemon, so it uses the transparent SVG instead — no cream box, no
-  // blend mode, original blue/gold unchanged. (The SVG export's paths
+  // in a cream box with a lemon border (Imke's choice, 13 Dec 2026) and
+  // uses the transparent SVG — no blend mode, original blue/gold
+  // unchanged, "Butter!" clearly readable. (The SVG export's paths
   // were vertically flipped; a flip transform on its group corrects it.)
   if (size === "lg") {
     return (
