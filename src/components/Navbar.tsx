@@ -6,7 +6,6 @@ import Logo from "./Logo";
 
 const links = [
   { label: "The Book", href: "/#the-book" },
-  { label: "The Tables", href: "/#the-tables" },
   { label: "Journal", href: "/journal" },
   { label: "About Imke", href: "/about" },
   { label: "Work With Me", href: "/work-with-me" },

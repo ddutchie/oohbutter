@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import basePath from "@/lib/basePath";
-import { posts, tables } from "@/lib/posts";
+import { posts, teaserTables, categories } from "@/lib/posts";
 import NewsletterForm from "@/components/NewsletterForm";
 import Logo, { ObBadge } from "@/components/Logo";
 
@@ -79,23 +79,24 @@ export default function Home() {
             <h2 className="font-display text-5xl text-deep-olive">The art of hosting</h2>
             <p className="mt-4 text-lg">
               Seven tables, each a complete menu with its own mood, season,
-              and plan. Recipes, rituals, and thoughtful details for
-              meaningful moments together.
+              and plan. Here&apos;s a taste of three of them — the rest stay
+              under wraps until closer to launch.
             </p>
             <ul className="mt-8 space-y-4">
-              {tables.map((t) => (
+              {teaserTables.map((t) => (
                 <li key={t.name} className="border-b border-deep-olive/10 pb-3">
                   <span className="font-semibold">{t.name}</span>
                   <span className="block text-sm mt-0.5">{t.sell}</span>
                 </li>
               ))}
               <li className="text-sm italic pt-1">
-                Plus the foundations: how to plan a menu, set a work order,
-                and equip a kitchen that works.
+                And four more tables inside — plus the foundations: how to
+                plan a menu, set a work order, and equip a kitchen that
+                works. Join the list and I&apos;ll reveal them one by one.
               </li>
             </ul>
             <Link href="#join-the-table" className="inline-block mt-8 bg-lemon text-deep-olive font-semibold px-7 py-3.5 rounded-full hover:bg-olive hover:text-cream transition-colors">
-              Join the list for launch news
+              Join the list for the reveals
             </Link>
           </div>
         </div>
@@ -105,7 +106,7 @@ export default function Home() {
       <section className="max-w-6xl mx-auto px-6 py-20">
         <div className="stripe-break-gold mb-12 rounded-full" />
         <h2 className="font-display text-5xl text-deep-olive">From the journal</h2>
-        <p className="mt-3 text-lg">A recipe, a table, or a hosting ritual every week — the book, one gathering at a time.</p>
+        <p className="mt-3 text-lg">A new recipe, a hosting ritual, or a seasonal table every week — the companion to the book, not the book itself.</p>
         <div className="grid md:grid-cols-3 gap-8 mt-10">
           {posts.map((p) => (
             <Link key={p.slug} href={`/journal/${p.slug}`} className="group bg-white/60 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
@@ -120,15 +121,15 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Choose your table */}
-      <section id="the-tables" className="max-w-6xl mx-auto px-6 pb-20">
-        <h2 className="font-display text-5xl text-deep-olive">Choose your table</h2>
-        <p className="mt-3 text-lg">Every post belongs to a table. Start with the gathering you want to have; the menu will follow.</p>
+      {/* Journal categories — reader-facing, not the book's tables */}
+      <section id="journal-categories" className="max-w-6xl mx-auto px-6 pb-20">
+        <h2 className="font-display text-5xl text-deep-olive">Start where you are</h2>
+        <p className="mt-3 text-lg">New recipes that aren&apos;t in the book, rituals that make hosting calm, and whatever the season is asking for. Pick a mood; dinner will follow.</p>
         <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-5 mt-10">
-          {tables.map((t) => (
-            <Link key={t.name} href="/journal" className={`${t.colour} ${"ink" in t ? t.ink : "text-cream"} rounded-3xl p-6 min-h-44 flex flex-col justify-end hover:-translate-y-1 transition-transform`}>
-              <span className="font-display text-3xl leading-tight">{t.name}</span>
-              <span className="text-sm mt-2 opacity-90">{t.sell}</span>
+          {categories.map((c) => (
+            <Link key={c.slug} href={`/journal#${c.slug}`} className={`${c.colour} ${c.ink} rounded-3xl p-6 min-h-44 flex flex-col justify-end hover:-translate-y-1 transition-transform`}>
+              <span className="font-display text-3xl leading-tight">{c.name}</span>
+              <span className="text-sm mt-2 opacity-90">{c.sell}</span>
             </Link>
           ))}
         </div>

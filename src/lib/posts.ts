@@ -33,13 +33,13 @@ export const posts: Post[] = [
       "Hello, I'm Imke. If we've met before, it was probably over a meal-prep menu or a catering enquiry — and thank you for that. But the centre of my cooking has moved, and it's time the website caught up.",
       "These days, my work is a book. It's called Ooh Butter: The art of hosting, and it's built on a simple belief: people don't need more recipes. They need a table — a whole menu that belongs together, a grocery list that makes one trip enough, and a work order that gets the heavy cooking done before the doorbell rings. Calm host, wiped counters, guests who feel looked after. That's the whole trick, and it's learnable.",
       "I came to this honestly. I trained at Le Cordon Bleu and cooked in kitchens all over the world; I've lived in West Africa and South Africa, and now I make my home in Toronto. Every move taught me the same lesson — the fastest way to turn an unfamiliar place into home is to feed people in it. A single scent can cross continents. A dash of cinnamon still carries me back to rainy Cape Town winters, eating warm cinnamon-and-sugar pancakes beside the fireplace. Food remembers, even when we think we've forgotten.",
-      "So this journal is the book, one gathering at a time. Each week I'll set a table here: sometimes a recipe from its pages, sometimes a ritual — how to plan a menu, how to never cook everything at once — sometimes just a season arriving in the market and asking to be cooked. Every post belongs to one of the book's tables, from slow brunch mornings to a Greek feast with feta in slabs, never crumbs.",
+      "So this journal is the companion to the book, not the book itself. Each week I'll share something from my actual kitchen: a new recipe that isn't in its pages, a hosting ritual — how to plan a menu, how to never cook everything at once — a pantry staple worth putting up, or just a season arriving in the market and asking to be cooked. Now and then, a taste from the book, so you can see what's coming. The complete tables stay where they belong: inside the covers.",
       "And butter? Friends and family laugh when I reach for it, because the concept of a \"recommended amount\" has never quite applied in my kitchen. Butter adds richness, warmth, and joy. It's generosity you can taste, and it's the name on the door for a reason.",
       "Tie your apron, unwrap the butter, and invite people in. Let's cook.",
       "— Imke",
     ],
     onTheTable:
-      "Start where the book starts: next, the bubbly rosemary and olive focaccia from the Harvest table — torn warm, pooled with olive oil, gone before you know it. Join the table below and it will land in your inbox.",
+      "Start with a taste of what's coming: next, the bubbly rosemary and olive focaccia — torn warm, pooled with olive oil, gone before you know it. It's one small piece of a much bigger table in the book. Join the table below and it will land in your inbox.",
     closing: "Good food. Brighter days.",
     images: [
       { src: "/images/journal/focaccia-hero.webp", alt: "A whole tray of golden focaccia dimpled with olives and rosemary" },
@@ -47,10 +47,10 @@ export const posts: Post[] = [
   },
   {
     slug: "bubbly-rosemary-olive-focaccia",
-    category: "Harvest Table · Recipes",
+    category: "From My Kitchen",
     title: "Bubbly Rosemary & Olive Focaccia, torn warm from the tray",
     standfirst:
-      "A golden, cloud-soft focaccia with a billowing crumb, rosemary and briny olives pooled in olive oil — the bread that turns a basket into the main event, and the first thing to disappear from the Harvest table.",
+      "A golden, cloud-soft focaccia with a billowing crumb, rosemary and briny olives pooled in olive oil — the bread that turns a basket into the main event, and the first thing to disappear from any table it lands on. A taste from the book, shared early.",
     hero: "/images/journal/focaccia-hero.webp",
     heroAlt: "A whole tray of golden focaccia dimpled with olives and rosemary, glossy with olive oil.",
     body: [
@@ -59,7 +59,7 @@ export const posts: Post[] = [
       "And in a pickle? There is no harm in buying a good focaccia from a favourite bakery and sprucing it up with herbs and a quick refresh in the oven. The table won't know, and neither will your guests. But when you have the day, make this one. The dimpling alone — fingertips pressed straight down through pillowy dough, olive oil pooling in every hollow — is worth it.",
     ],
     onTheTable:
-      "On the Harvest table, the focaccia is the vehicle for everything else: torn into the muhammara, dragged through the caprese juices, used to chase the last of the zhoug from the sweet potato plate. Bake it while the chicken rests — the oven is already hot, the timing writes itself, and it reaches the table warm, which is when it's at its most persuasive. One tray serves eight as part of the spread; if your people are bread people, make two and accept the compliments.",
+      "In the book, this focaccia sits at a table where it's the vehicle for everything else: torn into the muhammara, dragged through the caprese juices, used to chase the last of the zhoug from the sweet potato plate. Bake it while the chicken rests — the oven is already hot, the timing writes itself, and it reaches the table warm, which is when it's at its most persuasive. One tray serves eight as part of the spread; if your people are bread people, make two and accept the compliments.",
     closing: "Tear it warm — the table will do the rest.",
     images: [
       { src: "/images/journal/focaccia-dimpling.webp", alt: "Hands dimpling pillowy focaccia dough" },
@@ -115,7 +115,7 @@ export const posts: Post[] = [
   },
   {
     slug: "never-cook-everything-at-once",
-    category: "The Art of Hosting · Rituals",
+    category: "Hosting Rituals",
     title: "Never cook everything at once: the work order",
     standfirst:
       "The secret to calm entertaining isn't talent, it's sequence. How to plan a menu backwards so that when the doorbell rings, you're a host — not a short-order cook.",
@@ -134,18 +134,28 @@ export const posts: Post[] = [
       "That's the whole philosophy, really. A memorable meal doesn't require panic, perfection, or performance. It requires a thoughtful plan, good ingredients, and the confidence to enjoy your own gathering.",
     ],
     onTheTable:
-      "Try it with the Harvest table: focaccia dough made yesterday, muhammara made this morning, chicken in the oven before guests arrive, caprese assembled at the last minute — the one dish that asks for you. Everything else is already done.",
+      "Try it this weekend: bread dough made yesterday, a dip made this morning, the main in the oven before guests arrive, one fresh thing assembled at the last minute — the one dish that asks for you. Everything else is already done.",
     closing: "Plan it calmly — the table will do the rest.",
     images: [
-      { src: "/images/journal/table-chicken.webp", alt: "The Harvest table with the spatchcock chicken in the foreground" },
+      { src: "/images/journal/table-chicken.webp", alt: "A laden table with a whole roasted chicken in the foreground" },
     ],
   },
 ];
 
-export const tables = [
-  { name: "The Brunch Table", sell: "Scones still warm, terrine sliced thick, coffee that keeps coming", colour: "bg-petal", ink: "text-deep-olive" },
-  { name: "Harvest Table", sell: "Smoky dips, warm bread, everything torn, dipped, shared", colour: "bg-sky", ink: "text-deep-olive" },
-  { name: "The Greek Table", sell: "Lemon, garlic, oregano, and feta in slabs, never crumbs", colour: "bg-lemon", ink: "text-deep-olive" },
-  { name: "Moroccan Table", sell: "Slow lamb, warm spices, couscous to catch every sauce", colour: "bg-tomato" },
-  { name: "Party Food", sell: "Crostini, seed crackers, and a table that grazes all evening", colour: "bg-olive" },
+// Only three of the book's tables are named publicly for now — the rest
+// are revealed closer to launch. Do not list all seven on the site.
+export const teaserTables = [
+  { name: "The Brunch Table", sell: "Scones still warm, terrine sliced thick, coffee that keeps coming" },
+  { name: "The Harvest Table", sell: "Smoky dips, warm bread, everything torn, dipped, shared" },
+  { name: "The Greek Table", sell: "Lemon, garlic, oregano, and feta in slabs, never crumbs" },
+];
+
+// Reader-facing journal categories — deliberately NOT the book's table
+// names, so the journal complements the book instead of reproducing it.
+export const categories = [
+  { name: "From My Kitchen", slug: "from-my-kitchen", sell: "New recipes from my actual rotation — not in the book", colour: "bg-sky", ink: "text-deep-olive" },
+  { name: "Hosting Rituals", slug: "hosting-rituals", sell: "Calm plans, work orders, and how to be a guest at your own party", colour: "bg-lemon", ink: "text-deep-olive" },
+  { name: "Pantry Staples", slug: "pantry-staples", sell: "Things worth putting up, so future-you cooks easily", colour: "bg-olive", ink: "text-cream" },
+  { name: "Seasonal Tables", slug: "seasonal-tables", sell: "What the market is asking to be cooked, right now", colour: "bg-tomato", ink: "text-cream" },
+  { name: "Sweet Things", slug: "sweet-things", sell: "Cakes, puddings, and other good endings", colour: "bg-petal", ink: "text-deep-olive" },
 ];
