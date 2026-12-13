@@ -28,7 +28,7 @@ export const posts: Post[] = [
       "Ooh Butter has a new home — a journal of complete tables, calm plans, and food made to be shared. Come in; the kettle's on.",
     hero: "/images/journal/table-hero.webp",
     heroAlt:
-      "A long table set for a Mediterranean lunch — focaccia, dips, salads and a whole chicken, lemons scattered down the middle.",
+      "A long table set for a harvest lunch — focaccia, dips, salads and a whole chicken, lemons scattered down the middle.",
     body: [
       "Hello, I'm Imke. If we've met before, it was probably over a meal-prep menu or a catering enquiry — and thank you for that. But the centre of my cooking has moved, and it's time the website caught up.",
       "These days, my work is a book. It's called Ooh Butter: The art of hosting, and it's built on a simple belief: people don't need more recipes. They need a table — a whole menu that belongs together, a grocery list that makes one trip enough, and a work order that gets the heavy cooking done before the doorbell rings. Calm host, wiped counters, guests who feel looked after. That's the whole trick, and it's learnable.",
@@ -39,7 +39,7 @@ export const posts: Post[] = [
       "— Imke",
     ],
     onTheTable:
-      "Start where the book starts: next, the bubbly rosemary and olive focaccia from the Mediterranean table — torn warm, pooled with olive oil, gone before you know it. Join the table below and it will land in your inbox.",
+      "Start where the book starts: next, the bubbly rosemary and olive focaccia from the Harvest table — torn warm, pooled with olive oil, gone before you know it. Join the table below and it will land in your inbox.",
     closing: "Good food. Brighter days.",
     images: [
       { src: "/images/journal/focaccia-hero.webp", alt: "A whole tray of golden focaccia dimpled with olives and rosemary" },
@@ -47,10 +47,10 @@ export const posts: Post[] = [
   },
   {
     slug: "bubbly-rosemary-olive-focaccia",
-    category: "Mediterranean Lunch · Recipes",
+    category: "Harvest Table · Recipes",
     title: "Bubbly Rosemary & Olive Focaccia, torn warm from the tray",
     standfirst:
-      "A golden, cloud-soft focaccia with a billowing crumb, rosemary and briny olives pooled in olive oil — the bread that turns a basket into the main event, and the first thing to disappear from the Mediterranean table.",
+      "A golden, cloud-soft focaccia with a billowing crumb, rosemary and briny olives pooled in olive oil — the bread that turns a basket into the main event, and the first thing to disappear from the Harvest table.",
     hero: "/images/journal/focaccia-hero.webp",
     heroAlt: "A whole tray of golden focaccia dimpled with olives and rosemary, glossy with olive oil.",
     body: [
@@ -59,7 +59,7 @@ export const posts: Post[] = [
       "And in a pickle? There is no harm in buying a good focaccia from a favourite bakery and sprucing it up with herbs and a quick refresh in the oven. The table won't know, and neither will your guests. But when you have the day, make this one. The dimpling alone — fingertips pressed straight down through pillowy dough, olive oil pooling in every hollow — is worth it.",
     ],
     onTheTable:
-      "On the Mediterranean table, the focaccia is the vehicle for everything else: torn into the muhammara, dragged through the caprese juices, used to chase the last of the zhoug from the sweet potato plate. Bake it while the chicken rests — the oven is already hot, the timing writes itself, and it reaches the table warm, which is when it's at its most persuasive. One tray serves eight as part of the spread; if your people are bread people, make two and accept the compliments.",
+      "On the Harvest table, the focaccia is the vehicle for everything else: torn into the muhammara, dragged through the caprese juices, used to chase the last of the zhoug from the sweet potato plate. Bake it while the chicken rests — the oven is already hot, the timing writes itself, and it reaches the table warm, which is when it's at its most persuasive. One tray serves eight as part of the spread; if your people are bread people, make two and accept the compliments.",
     closing: "Tear it warm — the table will do the rest.",
     images: [
       { src: "/images/journal/focaccia-dimpling.webp", alt: "Hands dimpling pillowy focaccia dough" },
@@ -134,17 +134,17 @@ export const posts: Post[] = [
       "That's the whole philosophy, really. A memorable meal doesn't require panic, perfection, or performance. It requires a thoughtful plan, good ingredients, and the confidence to enjoy your own gathering.",
     ],
     onTheTable:
-      "Try it with the Mediterranean table: focaccia dough made yesterday, muhammara made this morning, chicken in the oven before guests arrive, caprese assembled at the last minute — the one dish that asks for you. Everything else is already done.",
+      "Try it with the Harvest table: focaccia dough made yesterday, muhammara made this morning, chicken in the oven before guests arrive, caprese assembled at the last minute — the one dish that asks for you. Everything else is already done.",
     closing: "Plan it calmly — the table will do the rest.",
     images: [
-      { src: "/images/journal/table-chicken.webp", alt: "The Mediterranean table with the spatchcock chicken in the foreground" },
+      { src: "/images/journal/table-chicken.webp", alt: "The Harvest table with the spatchcock chicken in the foreground" },
     ],
   },
 ];
 
 export const tables = [
   { name: "The Brunch Table", sell: "Scones still warm, terrine sliced thick, coffee that keeps coming", colour: "bg-petal", ink: "text-deep-olive" },
-  { name: "Mediterranean Lunch", sell: "Smoky dips, warm bread, everything torn, dipped, shared", colour: "bg-sky", ink: "text-deep-olive" },
+  { name: "Harvest Table", sell: "Smoky dips, warm bread, everything torn, dipped, shared", colour: "bg-sky", ink: "text-deep-olive" },
   { name: "The Greek Table", sell: "Lemon, garlic, oregano, and feta in slabs, never crumbs", colour: "bg-lemon", ink: "text-deep-olive" },
   { name: "Moroccan Table", sell: "Slow lamb, warm spices, couscous to catch every sauce", colour: "bg-tomato" },
   { name: "Party Food", sell: "Crostini, seed crackers, and a table that grazes all evening", colour: "bg-olive" },

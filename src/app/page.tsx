@@ -35,7 +35,7 @@ export default function Home() {
           <div className="absolute -inset-3 rounded-[2rem] bg-lemon/40 rotate-1" aria-hidden="true" />
           <Image
             src={`${basePath}/images/journal/table-hero.webp`}
-            alt="A long table set for a Mediterranean lunch — focaccia, dips, salads and a whole chicken, lemons scattered down the middle."
+            alt="A long table set for a harvest lunch — focaccia, dips, salads and a whole chicken, lemons scattered down the middle."
             width={1600} height={1067}
             className="relative rounded-[2rem] object-cover w-full h-full"
             priority
