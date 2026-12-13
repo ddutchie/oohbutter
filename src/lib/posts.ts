@@ -1,0 +1,151 @@
+export type Post = {
+  slug: string;
+  category: string;
+  title: string;
+  standfirst: string;
+  hero: string;
+  heroAlt: string;
+  body: string[]; // paragraphs; "## " prefix = subhead, "**" kept simple
+  onTheTable: string;
+  closing: string;
+  recipe?: {
+    title: string;
+    sell: string;
+    meta: string;
+    groups: { name: string; items: string[] }[];
+    method: { step: string; text: string }[];
+    notes: string[];
+  };
+  images?: { src: string; alt: string }[];
+};
+
+export const posts: Post[] = [
+  {
+    slug: "good-food-brighter-days",
+    category: "From My Kitchen",
+    title: "Good food. Brighter days.",
+    standfirst:
+      "Ooh Butter has a new home — a journal of complete tables, calm plans, and food made to be shared. Come in; the kettle's on.",
+    hero: "/images/journal/table-hero.webp",
+    heroAlt:
+      "A long table set for a Mediterranean lunch — focaccia, dips, salads and a whole chicken, lemons scattered down the middle.",
+    body: [
+      "Hello, I'm Imke. If we've met before, it was probably over a meal-prep menu or a catering enquiry — and thank you for that. But the centre of my cooking has moved, and it's time the website caught up.",
+      "These days, my work is a book. It's called Ooh Butter: The art of hosting, and it's built on a simple belief: people don't need more recipes. They need a table — a whole menu that belongs together, a grocery list that makes one trip enough, and a work order that gets the heavy cooking done before the doorbell rings. Calm host, wiped counters, guests who feel looked after. That's the whole trick, and it's learnable.",
+      "I came to this honestly. I trained at Le Cordon Bleu and cooked in kitchens all over the world; I've lived in West Africa and South Africa, and now I make my home in Toronto. Every move taught me the same lesson — the fastest way to turn an unfamiliar place into home is to feed people in it. A single scent can cross continents. A dash of cinnamon still carries me back to rainy Cape Town winters, eating warm cinnamon-and-sugar pancakes beside the fireplace. Food remembers, even when we think we've forgotten.",
+      "So this journal is the book, one gathering at a time. Each week I'll set a table here: sometimes a recipe from its pages, sometimes a ritual — how to plan a menu, how to never cook everything at once — sometimes just a season arriving in the market and asking to be cooked. Every post belongs to one of the book's tables, from slow brunch mornings to a Greek feast with feta in slabs, never crumbs.",
+      "And butter? Friends and family laugh when I reach for it, because the concept of a \"recommended amount\" has never quite applied in my kitchen. Butter adds richness, warmth, and joy. It's generosity you can taste, and it's the name on the door for a reason.",
+      "Tie your apron, unwrap the butter, and invite people in. Let's cook.",
+      "— Imke",
+    ],
+    onTheTable:
+      "Start where the book starts: next, the bubbly rosemary and olive focaccia from the Mediterranean table — torn warm, pooled with olive oil, gone before you know it. Join the table below and it will land in your inbox.",
+    closing: "Good food. Brighter days.",
+    images: [
+      { src: "/images/journal/focaccia-hero.webp", alt: "A whole tray of golden focaccia dimpled with olives and rosemary" },
+    ],
+  },
+  {
+    slug: "bubbly-rosemary-olive-focaccia",
+    category: "Mediterranean Lunch · Recipes",
+    title: "Bubbly Rosemary & Olive Focaccia, torn warm from the tray",
+    standfirst:
+      "A golden, cloud-soft focaccia with a billowing crumb, rosemary and briny olives pooled in olive oil — the bread that turns a basket into the main event, and the first thing to disappear from the Mediterranean table.",
+    hero: "/images/journal/focaccia-hero.webp",
+    heroAlt: "A whole tray of golden focaccia dimpled with olives and rosemary, glossy with olive oil.",
+    body: [
+      "This is the bread I make when I want the table to feel generous before anyone has even sat down. It arrives warm, it gets torn rather than sliced, and it does quiet diplomatic work: while the chicken rests and the salads are dressed, nobody is hungry, nobody is hovering in the kitchen. The focaccia holds the room.",
+      "It takes time, but almost none of it is hands-on — the dough does the work while you get on with your day. In fact, it prefers it that way. Made the day before and left to ferment slowly in the fridge, it bakes up with a deeper flavour and a crumb full of bubbles, which is exactly the kind of make-ahead magic this table runs on.",
+      "And in a pickle? There is no harm in buying a good focaccia from a favourite bakery and sprucing it up with herbs and a quick refresh in the oven. The table won't know, and neither will your guests. But when you have the day, make this one. The dimpling alone — fingertips pressed straight down through pillowy dough, olive oil pooling in every hollow — is worth it.",
+    ],
+    onTheTable:
+      "On the Mediterranean table, the focaccia is the vehicle for everything else: torn into the muhammara, dragged through the caprese juices, used to chase the last of the zhoug from the sweet potato plate. Bake it while the chicken rests — the oven is already hot, the timing writes itself, and it reaches the table warm, which is when it's at its most persuasive. One tray serves eight as part of the spread; if your people are bread people, make two and accept the compliments.",
+    closing: "Tear it warm — the table will do the rest.",
+    images: [
+      { src: "/images/journal/focaccia-dimpling.webp", alt: "Hands dimpling pillowy focaccia dough" },
+      { src: "/images/journal/focaccia-slice.webp", alt: "A lifted slice of focaccia showing its bubbly crumb" },
+      { src: "/images/journal/focaccia-board.webp", alt: "Cut focaccia squares on a board with muhammara" },
+    ],
+    recipe: {
+      title: "Bubbly Rosemary & Olive Focaccia",
+      sell: "A golden, cloud-soft focaccia with a billowing, bubbly crumb, fragrant rosemary and briny olives pooled in extra virgin olive oil.",
+      meta: "Makes one large tray, about 23 × 33 cm (9 × 13 in), serves 8 · Prep 25 minutes, plus autolyse, folds and proofing · Bake 25–30 minutes · Prep Ahead — the dough rewards a 12–24 hour cold ferment",
+      groups: [
+        {
+          name: "For the dough",
+          items: [
+            "470 g (2 cups) lukewarm water, 27–37°C (80–100°F)",
+            "560 g (4 cups) bread flour or Italian 00 flour, about 12% protein",
+            "8 g dried yeast (instant or active dry)",
+            "11 g (2 tsp) fine salt",
+            "1 tbsp extra virgin olive oil, plus lots more for the tray and drizzling",
+          ],
+        },
+        {
+          name: "For the topping",
+          items: [
+            "Rosemary sprigs",
+            "Olives (green, black, or a mix), pitted",
+            "2 tbsp extra virgin olive oil",
+            "Flaky sea salt",
+          ],
+        },
+      ],
+      method: [
+        { step: "Autolyse", text: "Stir the flour and lukewarm water together in a large bowl until no dry flour remains. It will look shaggy and rough — that's exactly right. Cover and leave at room temperature for 30–60 minutes; the flour hydrates and the gluten begins to develop on its own." },
+        { step: "Add the yeast and salt", text: "Sprinkle the yeast over the rested dough (bloom active dry yeast first in a splash of warm water for 5 minutes; instant goes straight in). Add the salt and mix with a spatula or wet hand until it comes together into a soft, wet, stretchy mass, 2–3 minutes. Use fresh yeast — I keep mine in the freezer, because yeast expires and nobody tells you." },
+        { step: "Work in the olive oil", text: "Add the tablespoon of oil and fold the dough over itself until the oil is absorbed and the dough feels silky and elastic. It will still be quite sticky. Sticky is a feature." },
+        { step: "Build the bubbles with folds", text: "Cover and rest 30 minutes, then stretch-and-fold: reach under one side, stretch it up and over to the opposite side, repeat all the way around. Rest 30 minutes and repeat — 3–4 sets over about 1½–2 hours, until smooth, elastic, and visibly airy." },
+        { step: "Ferment", text: "Cover and let rise at room temperature for 1–2 hours, until doubled, puffy, and full of bubbles. Or, better, refrigerate overnight (see Chef Notes)." },
+        { step: "Into the tray", text: "Grease a large tray generously with olive oil — be generous, the oil does the crisping. Tip the dough in and ease it toward the corners with oiled hands. If it resists, rest it 15 minutes and stretch again. Cover and relax 30–45 minutes." },
+        { step: "Dimple and top", text: "Warm the 2 tbsp olive oil with the rosemary sprigs for a minute so the oil takes on the herb. Press your fingertips straight down into the dough, all the way to the tray — don't be shy, this is what makes it bubbly. Tuck the olives into the dimples, scatter the rosemary, drizzle over the herb oil." },
+        { step: "Final proof", text: "Cover and proof until puffy, jiggly, and freckled with small bubbles, 45–60 minutes. Meanwhile heat the oven to 220°C (425°F)." },
+        { step: "Bake", text: "25–30 minutes, until deep golden all over with a crisp, glossy top. If the bottom needs crisping, slide it onto the oven floor or a preheated stone for the last 5 minutes." },
+        { step: "Finish", text: "A final flourish of olive oil and a shower of flaky salt while hot. Cool 10 minutes, then tear into pieces and serve warm." },
+      ],
+      notes: [
+        "Autolyse is the bubble-maker: flour and water resting alone for even 30 minutes means less mixing later, a more relaxed dough, and a lighter, more open crumb.",
+        "Water temperature matters: too hot kills the yeast; too cold and everything crawls. Lukewarm, like bathwater.",
+        "Sticky is a feature: this is a wet dough by design. Wet hands, an oiled spatula, patience — never extra flour, or you'll lose the bubbles.",
+        "Make it ahead: after the folds, refrigerate the covered dough 12–24 hours instead of the room-temperature ferment. Cold dough is easier to handle and the flavour deepens. Tray, dimple, top, and bake as written.",
+        "Toppings your way: thyme, torn cherry tomatoes, caramelized onion, or chilli flakes all love this dough. The rosemary and flaky salt are non-negotiable.",
+        "Storage: best the day it's baked, still warm. Leftovers keep 2 days in a paper bag; refresh in a hot oven for 5 minutes.",
+      ],
+    },
+  },
+  {
+    slug: "never-cook-everything-at-once",
+    category: "The Art of Hosting · Rituals",
+    title: "Never cook everything at once: the work order",
+    standfirst:
+      "The secret to calm entertaining isn't talent, it's sequence. How to plan a menu backwards so that when the doorbell rings, you're a host — not a short-order cook.",
+    hero: "/images/journal/passing-dishes.webp",
+    heroAlt: "Friends passing dishes hand to hand around a laden table.",
+    body: [
+      "Magic happens when people gather around a set table. But let me tell you what kills the magic: the host, sweating in the kitchen, plating a main course while the guests make polite conversation in the other room and the starter goes cold. We've all been that host. Most of us have been that guest.",
+      "The difference between a frantic evening and a calm one is rarely skill. It's sequence. The secret to calm entertaining is simple: never cook everything at once.",
+      "Here's how I think about it. Every dish on a menu has a natural moment — the thing that improves overnight, the thing that's happy at room temperature, the one thing that truly needs the last ten minutes. A good menu is built so those moments don't collide. One dish wants the oven early, one wants it late, one never goes near it. If everything needs to be hot, crisp, and finished at 7 p.m., the menu is wrong, not you.",
+      "So plan backwards from the doorbell. Guests at seven? Then by 6:45 the heavy cooking is finished, the counters are wiped, something is ready to pour, and you're wearing the clothes you meant to wear. Work back from there: what goes into the oven at six, what comes out of the fridge at five, what was made yesterday while the house was quiet. The timeline isn't homework. It's the thing that buys you your own evening.",
+      "## A few rules that carry most of the weight",
+      "One last-minute dish, maximum. Everything else is made ahead, served at room temperature, or finished with a drizzle and a scatter. The caprese gets its crackling capers at the end; nothing else on that table asks for anything.",
+      "Set the stage in the morning. Table laid, glassware polished, serving bowls out with sticky notes saying what goes where. It feels fussy at 10 a.m. and like genius at 6:45 p.m.",
+      "Let the menu balance itself. Rich needs bright, soft needs crunch, and no ingredient gets to be the star twice. A menu that balances on the plate also balances in the kitchen — the heavy, the fresh, the make-ahead, the last-minute, all in proportion.",
+      "Feed people early. Something torn, dipped, and shared within minutes of arrival — warm focaccia, a bowl of muhammara — changes the temperature of the whole evening. Nobody hovers. Nobody's hungry. The table starts doing the work.",
+      "That's the whole philosophy, really. A memorable meal doesn't require panic, perfection, or performance. It requires a thoughtful plan, good ingredients, and the confidence to enjoy your own gathering.",
+    ],
+    onTheTable:
+      "Try it with the Mediterranean table: focaccia dough made yesterday, muhammara made this morning, chicken in the oven before guests arrive, caprese assembled at the last minute — the one dish that asks for you. Everything else is already done.",
+    closing: "Plan it calmly — the table will do the rest.",
+    images: [
+      { src: "/images/journal/table-chicken.webp", alt: "The Mediterranean table with the spatchcock chicken in the foreground" },
+    ],
+  },
+];
+
+export const tables = [
+  { name: "The Brunch Table", sell: "Scones still warm, terrine sliced thick, coffee that keeps coming", colour: "bg-pistachio" },
+  { name: "Mediterranean Lunch", sell: "Smoky dips, warm bread, everything torn, dipped, shared", colour: "bg-butter-blue" },
+  { name: "The Greek Table", sell: "Lemon, garlic, oregano, and feta in slabs, never crumbs", colour: "bg-sky-400" },
+  { name: "Moroccan Table", sell: "Slow lamb, warm spices, couscous to catch every sauce", colour: "bg-tomato" },
+  { name: "Party Food", sell: "Crostini, seed crackers, and a table that grazes all evening", colour: "bg-butter-gold" },
+];

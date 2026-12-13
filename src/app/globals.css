@@ -1,30 +1,45 @@
 @import "tailwindcss";
 
 @theme inline {
-  /* Brand colours */
-  --color-butter:        #F2D06B;
-  --color-royal:        #3D4EC6;
-  --color-earth-green:  #6D9B7A;
-  --color-soft-blue:    #BEAF96;
-  --color-vibrant-orange: #C97B62;
-  --color-pewter-pink:  #8EB0BA;
-  --color-natural-tan:  #B5967D;
-  --color-cream:        #E8DCC8;
-  --color-warm-white:   #FAF7F2;
-  --color-stone:        #D4CFC9;
+  /* Ooh Butter brand foundations (Figma Book Design, Dec 2026):
+     blue and gold grounded by warm neutrals */
+  --color-butter-blue: #2e2fd0;
+  --color-butter-gold: #f2b705;
+  --color-cream: #fff6e3;
+  --color-oat: #f3e9d2;
+  --color-tomato: #d94f30;
+  --color-pistachio: #7a9a4e;
+  --color-charcoal: #26221c;
 
-  /* Typography */
-  --font-advent:  var(--font-advent-pro);
-  --font-alfa:    var(--font-alfa-slab);
-  --font-body:    var(--font-advent-pro);
+  --font-display: var(--font-give-you-glory);
+  --font-body: var(--font-poppins);
 }
 
-html {
-  scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
-  background: theme(--color-warm-white);
-  color: #1a1a1a;
-  font-family: var(--font-advent-pro), sans-serif;
+  background: var(--color-cream);
+  color: var(--color-charcoal);
+  font-family: var(--font-poppins), sans-serif;
+  font-weight: 300;
+}
+
+/* Blue-and-cream painted stripe — section breaks only, never under body text.
+   Placeholder for Jana's pattern assets (lemon & blue / aperitif table). */
+.stripe-break {
+  height: 18px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--color-butter-blue) 0 14px,
+    var(--color-cream) 14px 28px
+  );
+  opacity: 0.85;
+}
+.stripe-break-gold {
+  height: 10px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--color-butter-gold) 0 18px,
+    var(--color-cream) 18px 36px
+  );
 }

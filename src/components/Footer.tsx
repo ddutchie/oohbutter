@@ -1,62 +1,34 @@
 import Link from "next/link";
-import Logo from "./Logo";
+import Logo, { ObBadge } from "./Logo";
 
 export default function Footer() {
   return (
-    <footer className="bg-[#3D4EC6] text-[#F2D06B]">
-      <div className="max-w-6xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-3 gap-12">
-        {/* Brand */}
-        <div className="flex flex-col gap-4">
-          <Logo size="md" variant="light" />
-          <p className="font-[family-name:var(--font-advent-pro)] text-[#F2D06B]/80 text-sm leading-relaxed max-w-xs">
-            Chef-crafted. Real food. Made with love and a whole lot of butter.
+    <footer className="bg-cream">
+      <div className="stripe-break" />
+      <div className="max-w-6xl mx-auto px-6 py-14 flex flex-col md:flex-row gap-10 md:items-start md:justify-between">
+        <div>
+          <Logo />
+          <p className="font-display text-2xl text-tomato mt-4">Good food. Warm hearts. Happy tables.</p>
+          <p className="text-sm mt-3 max-w-xs">
+            Complete tables, calm plans, and food that remembers where it came from. By Imke Bekker, Toronto.
           </p>
         </div>
-
-        {/* Nav links */}
-        <div className="flex flex-col gap-3">
-          <h3 className="font-[family-name:var(--font-advent-pro)] font-700 uppercase tracking-widest text-xs text-[#F2D06B]/60 mb-2">
-            Navigate
-          </h3>
-          {[
-            { label: "Home", href: "/" },
-            { label: "Meal Prep", href: "/meal-prep" },
-            { label: "Events & Catering", href: "/events" },
-            { label: "About", href: "/about" },
-          ].map((l) => (
-            <Link
-              key={l.href}
-              href={l.href}
-              className="font-[family-name:var(--font-advent-pro)] font-500 text-sm hover:text-white transition-colors"
-            >
-              {l.label}
-            </Link>
-          ))}
-        </div>
-
-        {/* Contact */}
-        <div className="flex flex-col gap-3">
-          <h3 className="font-[family-name:var(--font-advent-pro)] font-700 uppercase tracking-widest text-xs text-[#F2D06B]/60 mb-2">
-            Say Hello
-          </h3>
-          <a
-            href="https://instagram.com/ooh.butter"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-[family-name:var(--font-advent-pro)] font-500 text-sm hover:text-white transition-colors"
-          >
-            @ooh.butter
+        <nav className="flex flex-col gap-2 text-sm font-medium">
+          <Link href="/#the-book" className="hover:text-butter-blue">The Book</Link>
+          <Link href="/journal" className="hover:text-butter-blue">Journal</Link>
+          <Link href="/about" className="hover:text-butter-blue">About Imke</Link>
+          <Link href="/work-with-me" className="hover:text-butter-blue">Work With Me</Link>
+        </nav>
+        <div className="flex flex-col gap-2 text-sm">
+          <a href="https://www.instagram.com/ooh.butter" target="_blank" rel="noreferrer" className="font-medium hover:text-butter-blue">
+            Instagram · @ooh.butter
           </a>
-          <p className="font-[family-name:var(--font-advent-pro)] text-[#F2D06B]/80 text-sm">
-            Toronto, Canada
-          </p>
+          <span>West Africa · South Africa · Canada</span>
+          <ObBadge className="w-14 h-14 text-2xl mt-2" />
         </div>
       </div>
-
-      <div className="border-t border-[#F2D06B]/20">
-        <p className="max-w-6xl mx-auto px-6 py-4 text-center font-[family-name:var(--font-advent-pro)] text-xs text-[#F2D06B]/50">
-          © {new Date().getFullYear()} OohButter. All rights reserved.
-        </p>
+      <div className="border-t border-oat py-5 text-center text-xs">
+        © {new Date().getFullYear()} Ooh Butter! · Imke Bekker
       </div>
     </footer>
   );
