@@ -8,17 +8,30 @@ import basePath from "@/lib/basePath";
  * original colours; do not recolour or stretch.
  */
 export default function Logo({ size = "sm" }: { size?: "sm" | "lg" }) {
-  // Nav/footer sit on the logo-background cream (#FFF8E8), so no blend
-  // is needed there — the artwork ground matches exactly. The large
-  // cover-block logo sits on lemon, where multiply drops the cream box.
-  const cls = size === "lg" ? "h-24 md:h-28 w-auto mix-blend-multiply" : "h-11 md:h-12 w-auto";
+  // Nav/footer sit on the logo-background cream (#FFF8E8), so the PNG's
+  // cream ground matches exactly there. The large cover-block logo sits
+  // on lemon, so it uses the transparent SVG instead — no cream box, no
+  // blend mode, original blue/gold unchanged. (The SVG export's paths
+  // were vertically flipped; a flip transform on its group corrects it.)
+  if (size === "lg") {
+    return (
+      <Image
+        src={`${basePath}/images/brand/ooh-butter-wordmark.svg`}
+        alt="Ooh Butter!"
+        width={425}
+        height={293}
+        className="h-24 md:h-28 w-auto"
+        priority
+      />
+    );
+  }
   return (
     <Image
       src={`${basePath}/images/brand/ooh-butter-wordmark.png`}
       alt="Ooh Butter!"
       width={460}
       height={307}
-      className={cls}
+      className="h-11 md:h-12 w-auto"
       priority
     />
   );
