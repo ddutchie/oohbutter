@@ -143,7 +143,7 @@ export const posts: Post[] = [
 ];
 
 // Only three of the book's tables are named publicly for now — the rest
-// are revealed closer to launch. Do not list all seven on the site.
+// are revealed closer to launch. Do not list all eight on the site.
 export const teaserTables = [
   { name: "The Brunch Table", sell: "Scones still warm, terrine sliced thick, coffee that keeps coming" },
   { name: "The Harvest Table", sell: "Smoky dips, warm bread, everything torn, dipped, shared" },

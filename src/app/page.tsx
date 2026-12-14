@@ -85,7 +85,7 @@ export default function Home() {
           <div>
             <h2 className="font-display text-5xl text-deep-olive">The art of hosting</h2>
             <p className="mt-4 text-lg">
-              Seven tables, each a complete menu with its own mood, season,
+              Eight tables, each a complete menu with its own mood, season,
               and plan. Here&apos;s a taste of three of them — the rest stay
               under wraps until closer to launch.
             </p>
@@ -97,7 +97,7 @@ export default function Home() {
                 </li>
               ))}
               <li className="text-sm italic pt-1">
-                And four more tables inside — plus the foundations: how to
+                And five more tables inside — plus the foundations: how to
                 plan a menu, set a work order, and equip a kitchen that
                 works. Join the list and I&apos;ll reveal them one by one.
               </li>
