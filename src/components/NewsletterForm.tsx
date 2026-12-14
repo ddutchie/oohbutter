@@ -1,36 +1,38 @@
 "use client";
 
-import { useState } from "react";
+import { useId } from "react";
 
 /**
- * Newsletter signup — PLACEHOLDER. No backend yet: on submit it shows a
- * friendly note. Wire to the chosen platform (Substack/Mailchimp/ConvertKit)
- * once Imke decides; see platform plan open questions.
+ * Newsletter signup via Buttondown's public embed endpoint.
+ * The confirmation opens in a popup window, leaving the journal page in place.
  */
 export default function NewsletterForm() {
-  const [done, setDone] = useState(false);
-  if (done) {
-    return (
-      <p className="font-display text-3xl text-deep-olive">
-        Your seat is saved — see you at the table.
-      </p>
-    );
-  }
+  const emailId = `buttondown-email-${useId().replace(/:/g, "")}`;
+
   return (
     <form
-      className="flex flex-col sm:flex-row gap-3 max-w-md"
-      onSubmit={(e) => {
-        e.preventDefault();
-        setDone(true);
+      action="https://buttondown.com/api/emails/embed-subscribe/oohbutter"
+      method="post"
+      target="popupwindow"
+      onSubmit={() => {
+        window.open("https://buttondown.com/oohbutter", "popupwindow");
       }}
+      className="embeddable-buttondown-form flex flex-col sm:flex-row gap-3 max-w-md w-full"
     >
+      <label htmlFor={emailId} className="sr-only">
+        Email address
+      </label>
       <input
+        id={emailId}
         type="email"
+        name="email"
+        autoComplete="email"
+        inputMode="email"
         required
         placeholder="Your email address"
-        aria-label="Email address"
-        className="flex-1 rounded-full px-5 py-3 text-deep-olive bg-white/95 outline-none focus:ring-2 focus:ring-olive"
+        className="flex-1 min-w-0 rounded-full px-5 py-3 text-deep-olive bg-white/95 outline-none focus:ring-2 focus:ring-olive"
       />
+      <input type="hidden" name="embed" value="1" />
       <button
         type="submit"
         className="rounded-full px-6 py-3 font-semibold whitespace-nowrap bg-lemon text-deep-olive hover:bg-cream transition-colors"
