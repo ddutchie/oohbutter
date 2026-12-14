@@ -52,22 +52,21 @@ export default function Home() {
       <section className="max-w-6xl mx-auto px-6 py-20 grid md:grid-cols-[1fr_auto_1fr] gap-10 items-center">
         <StripePanel variant="lemon" className="hidden lg:block w-44 justify-self-start rounded-2xl -rotate-2 shadow-sm" />
         <div className="max-w-3xl text-center">
-        <h2 className="font-display text-5xl text-deep-olive">Hosting, without the panic.</h2>
+        <p className="text-xs font-semibold tracking-[0.25em] text-tomato uppercase">The Ooh Butter Cookbook — Coming Soon</p>
+        <h2 className="font-display text-5xl text-deep-olive mt-3">Hosting, without the panic.</h2>
         <p className="mt-6 text-lg leading-relaxed">
           Most cookbooks hand you recipes and leave you alone with the timing.
-          This one hands you the whole table — the menu, the grocery list, the
-          work order — so the heavy cooking is finished, the counters are
-          wiped, and when the doorbell rings, you&apos;re a host again, not a
-          short-order cook.
+          This one hands you the whole table — the curated menus, the
+          consolidated grocery lists, and the step-by-step prep order — so the
+          heavy cooking is finished, the counters are wiped, and when the
+          doorbell rings, you&apos;re a host again, not a short-order cook.
         </p>
         <p className="mt-4 text-lg leading-relaxed">
-          Classical technique, made approachable. Seasonal abundance. And
-          butter, of course — friends laugh when I reach for it, because the
-          concept of a &ldquo;recommended amount&rdquo; has never quite
-          applied in my kitchen.
-        </p>
-        <p className="font-display text-4xl text-tomato mt-10 leading-[1.2]">
-          &ldquo;Butter adds richness, warmth, and joy.&rdquo;
+          Inside, you&apos;ll find classical technique made approachable, a
+          love for seasonal abundance, and plenty of butter, of course.
+          Friends laugh when I reach for it, because the concept of a
+          &ldquo;recommended amount&rdquo; has never quite applied in my
+          kitchen — after all, butter adds richness, warmth, and joy.
         </p>
         </div>
         <StripePanel variant="tomato" className="hidden lg:block w-44 justify-self-end rounded-2xl rotate-2 shadow-sm" />
