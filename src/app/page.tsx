@@ -38,9 +38,9 @@ export default function Home() {
           {/* Jana's stripe pattern panel peeking out behind the photo */}
           <StripePanel variant="tomato" className="absolute -right-4 -bottom-6 w-36 md:w-44 rounded-2xl rotate-3 shadow-md" />
           <Image
-            src={`${basePath}/images/journal/table-hero.webp`}
-            alt="A long table set for a harvest lunch — focaccia, dips, salads and a whole chicken, lemons scattered down the middle."
-            width={1600} height={1067}
+            src={`${basePath}/images/journal/hero-table-overhead.webp`}
+            alt="Overhead view of friends sharing roast chicken, salad, bread and charcuterie around a blue-striped table outdoors."
+            width={1024} height={768}
             className="relative rounded-[2rem] object-cover w-full h-full"
             priority
           />
