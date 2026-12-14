@@ -16,11 +16,14 @@ export default function Home() {
             Good food.<br />Brighter days.
           </h1>
           <p className="mt-6 text-lg leading-relaxed">
-            I&apos;m Imke Bekker — chef, teacher, and firm believer that a set
-            table can turn an ordinary Tuesday into something worth
-            remembering. Ooh Butter is my cookbook and journal of complete
-            tables: menus planned calmly, cooked generously, and made to be
-            shared.
+            I&apos;m Imke — chef, teacher, and firm believer that a
+            thoughtfully set table can turn an ordinary evening into
+            something unforgettable. Ooh Butter is where I share practical
+            culinary guidance and modern hosting etiquette to help you feel
+            at ease in the kitchen and at the table. Whether you are learning
+            to cook from scratch, planning your first dinner party menu, or
+            trying to master the prep and timing so you can actually enjoy
+            your own guests, you&apos;re in the right place.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <Link href="/journal" className="bg-lemon text-deep-olive font-semibold px-7 py-3.5 rounded-full hover:bg-olive hover:text-cream transition-colors">
