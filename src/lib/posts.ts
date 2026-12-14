@@ -153,9 +153,9 @@ export const teaserTables = [
 // Reader-facing journal categories — deliberately NOT the book's table
 // names, so the journal complements the book instead of reproducing it.
 export const categories = [
-  { name: "From My Kitchen", slug: "from-my-kitchen", sell: "New recipes from my actual rotation — not in the book", colour: "bg-sky", ink: "text-deep-olive" },
+  { name: "From My Kitchen", slug: "from-my-kitchen", sell: "Explore new recipes exclusive to the website", colour: "bg-sky", ink: "text-deep-olive" },
   { name: "Hosting Rituals", slug: "hosting-rituals", sell: "Calm plans, work orders, and how to be a guest at your own party", colour: "bg-lemon", ink: "text-deep-olive" },
   { name: "Pantry Staples", slug: "pantry-staples", sell: "Things worth putting up, so future-you cooks easily", colour: "bg-olive", ink: "text-cream" },
-  { name: "Seasonal Tables", slug: "seasonal-tables", sell: "What the market is asking to be cooked, right now", colour: "bg-tomato", ink: "text-cream" },
-  { name: "Sweet Things", slug: "sweet-things", sell: "Cakes, puddings, and other good endings", colour: "bg-petal", ink: "text-deep-olive" },
+  { name: "Seasonal Tables", slug: "seasonal-tables", sell: "Cooking what's in season right now", colour: "bg-tomato", ink: "text-cream" },
+  { name: "Sweet Things", slug: "sweet-things", sell: "Desserts and sweet treats", colour: "bg-petal", ink: "text-deep-olive" },
 ];

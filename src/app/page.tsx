@@ -131,7 +131,7 @@ export default function Home() {
       {/* Journal categories — reader-facing, not the book's tables */}
       <section id="journal-categories" className="max-w-6xl mx-auto px-6 pb-20">
         <h2 className="font-display text-5xl text-deep-olive">Start where you are</h2>
-        <p className="mt-3 text-lg">New recipes that aren&apos;t in the book, rituals that make hosting calm, and whatever the season is asking for. Pick a mood; dinner will follow.</p>
+        <p className="mt-3 text-lg">Whether you are looking for new recipe inspiration, trying to spruce up your hosting skills, or just looking for general guidance, you can peruse through the sections below.</p>
         <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-5 mt-10">
           {categories.map((c) => (
             <Link key={c.slug} href={`/journal#${c.slug}`} className={`${c.colour} ${c.ink} rounded-3xl overflow-hidden min-h-44 flex flex-col hover:-translate-y-1 transition-transform`}>
