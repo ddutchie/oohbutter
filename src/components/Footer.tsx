@@ -1,4 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
+import basePath from "@/lib/basePath";
 import Logo, { ObBadge } from "./Logo";
 import { IllustrationStrip } from "./Illustration";
 
@@ -28,8 +30,17 @@ export default function Footer() {
           <ObBadge className="w-14 h-14 text-2xl mt-2" />
         </div>
       </div>
-      <div className="border-t border-deep-olive/15 py-5 text-center text-xs">
-        © {new Date().getFullYear()} Ooh Butter! · Imke Bekker
+      <div className="border-t border-deep-olive/15 py-5 text-center text-xs flex items-center justify-center gap-1.5">
+        <span>© {new Date().getFullYear()} Ooh Butter!</span>
+        <Image
+          src={`${basePath}/images/brand/butter-icon.png`}
+          alt=""
+          width={20}
+          height={20}
+          className="h-4 w-4"
+          aria-hidden="true"
+        />
+        <span>Imke Bekker</span>
       </div>
     </footer>
   );
