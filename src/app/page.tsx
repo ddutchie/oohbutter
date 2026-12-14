@@ -162,16 +162,17 @@ export default function Home() {
             <p className="text-xs font-semibold tracking-[0.25em] text-tomato uppercase">West Africa · South Africa · Canada</p>
             <h2 className="font-display text-5xl text-deep-olive mt-3">Hello, I&apos;m Imke.</h2>
             <p className="mt-5 text-lg leading-relaxed">
-              I love to eat, but even more than that, I love putting on an
-              apron, pulling out my favourite knives, and setting the stage
-              for a day — or five stolen minutes — in front of the stove.
+              Nothing beats the quiet ritual of tying on an apron, pulling
+              out my favourite knives, and setting the stage for an afternoon
+              — or even five stolen minutes — in front of the stove.
             </p>
             <p className="mt-4 text-lg leading-relaxed">
-              I trained at Le Cordon Bleu, cooked in kitchens all over the
-              world, and learned how to turn unfamiliar places into home. A
-              dash of cinnamon still carries me back to rainy Cape Town
-              winters, eating warm cinnamon-and-sugar pancakes beside the
-              fireplace.
+              After training at Le Cordon Bleu and cooking across three
+              continents, I&apos;ve learned that good food is the fastest way
+              to turn an unfamiliar place into home. A simple dash of cinnamon
+              still carries me back to rainy Cape Town winters, eating warm
+              cinnamon-and-sugar pancakes beside the fireplace — the exact
+              kind of comfort and memory-making I hope to bring to your table.
             </p>
             <Link href="/about" className="inline-block mt-6 font-semibold text-olive hover:text-tomato">
               More about me →
