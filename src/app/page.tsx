@@ -14,7 +14,7 @@ export default function Home() {
       <section className="max-w-6xl mx-auto px-6 pt-14 pb-16 grid md:grid-cols-2 gap-12 items-center">
         <div>
           <h1 className="font-display text-6xl md:text-7xl text-deep-olive leading-[0.92]">
-            Good food.<br />Brighter days.
+            Good Food,<br />Always
           </h1>
           <p className="mt-6 text-lg leading-relaxed">
             I&apos;m Imke — chef, teacher, and firm believer that a

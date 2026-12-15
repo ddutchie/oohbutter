@@ -17,7 +17,7 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Ooh Butter! — Good food. Brighter days.",
+  title: "Ooh Butter! — Good Food, Always",
   description:
     "Ooh Butter is Imke Bekker's cookbook and journal of complete tables: menus planned calmly, cooked generously, and made to be shared.",
 };
