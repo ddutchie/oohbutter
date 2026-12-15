@@ -11,7 +11,7 @@ const staples = [
   "Garlic",
   "Eggs",
   "Parmesan",
-  "Roast chicken",
+  "Rotisserie chicken",
   "Tinned tomatoes",
   "Chickpeas",
   "Tahini",
