@@ -3,6 +3,7 @@ import Link from "next/link";
 import basePath from "@/lib/basePath";
 import { posts, teaserTables, categories } from "@/lib/posts";
 import NewsletterForm from "@/components/NewsletterForm";
+import FridgeNote from "@/components/FridgeNote";
 import Logo, { ObBadge } from "@/components/Logo";
 import { StripePanel, PatternTile } from "@/components/Illustration";
 
@@ -147,6 +148,27 @@ export default function Home() {
             </Link>
           ))}
         </div>
+      </section>
+
+      {/* The fridge note — pantry staples */}
+      <section className="max-w-6xl mx-auto px-6 pb-24 grid md:grid-cols-2 gap-14 items-center">
+        <div>
+          <p className="text-xs font-semibold tracking-[0.25em] text-tomato uppercase">Pantry Staples</p>
+          <h2 className="font-display text-5xl text-deep-olive mt-3">On my fridge</h2>
+          <p className="mt-5 text-lg leading-relaxed">
+            Every kitchen has a note like this — the things that must never
+            run out, because with them in the house, dinner is always
+            possible. These are mine.
+          </p>
+          <p className="mt-4 text-lg leading-relaxed">
+            Tick what you&apos;re missing, copy the list, and your future
+            self will thank you at 6pm on a Tuesday.
+          </p>
+          <Link href="/journal#pantry-staples" className="inline-block mt-6 font-semibold text-olive hover:text-tomato">
+            More pantry staples in the journal →
+          </Link>
+        </div>
+        <FridgeNote />
       </section>
 
       {/* About */}
