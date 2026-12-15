@@ -13,9 +13,8 @@ export default function Journal() {
         <div>
       <h1 className="font-display text-6xl text-deep-olive">The journal</h1>
       <p className="mt-4 text-lg max-w-2xl">
-        The companion to the book, not the book itself — new recipes that
-        aren&apos;t in its pages, hosting rituals, pantry staples, and
-        whatever the season is asking to be cooked. One post a week.
+        New recipes, hosting rituals, pantry staples, and whatever the
+        season is asking to be cooked. One post a week.
       </p>
         </div>
         <StripePanel variant="lemon" className="hidden sm:block w-36 md:w-44 shrink-0 rounded-2xl rotate-2 shadow-sm" />

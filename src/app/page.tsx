@@ -114,7 +114,7 @@ export default function Home() {
       <section className="max-w-6xl mx-auto px-6 py-20">
         <div className="stripe-break-gold mb-12 rounded-full" />
         <h2 className="font-display text-5xl text-deep-olive">From the journal</h2>
-        <p className="mt-3 text-lg">A new recipe, a hosting ritual, or a seasonal table every week — the companion to the book, not the book itself.</p>
+        <p className="mt-3 text-lg">A new recipe, a hosting ritual, or a seasonal table every week.</p>
         <div className="grid md:grid-cols-3 gap-8 mt-10">
           {posts.map((p) => (
             <Link key={p.slug} href={`/journal/${p.slug}`} className="group bg-white/60 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
