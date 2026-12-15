@@ -23,7 +23,7 @@ export const posts: Post[] = [
   {
     slug: "good-food-brighter-days",
     category: "From My Kitchen",
-    title: "Good food. Brighter days.",
+    title: "Good Food, Always",
     standfirst:
       "Ooh Butter has a new home — a journal of complete tables, calm plans, and food made to be shared. Come in; the kettle's on.",
     hero: "/images/journal/table-hero.webp",
@@ -40,7 +40,7 @@ export const posts: Post[] = [
     ],
     onTheTable:
       "Start with a taste of what's coming: next, the bubbly rosemary and olive focaccia — torn warm, pooled with olive oil, gone before you know it. It's one small piece of a much bigger table in the book. Join the table below and it will land in your inbox.",
-    closing: "Good food. Brighter days.",
+    closing: "Good Food, Always.",
     images: [
       { src: "/images/journal/focaccia-hero.webp", alt: "A whole tray of golden focaccia dimpled with olives and rosemary" },
     ],
