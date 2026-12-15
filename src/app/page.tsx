@@ -153,8 +153,8 @@ export default function Home() {
       {/* The fridge note — pantry staples */}
       <section className="max-w-6xl mx-auto px-6 pb-24 grid md:grid-cols-2 gap-14 items-center">
         <div>
-          <p className="text-xs font-semibold tracking-[0.25em] text-tomato uppercase">Pantry Staples</p>
-          <h2 className="font-display text-5xl text-deep-olive mt-3">On my fridge</h2>
+          <p className="text-xs font-semibold tracking-[0.25em] text-tomato uppercase">Never run out</p>
+          <h2 className="font-display text-5xl text-deep-olive mt-3">Fridge and Pantry Staples</h2>
           <p className="mt-5 text-lg leading-relaxed">
             Every kitchen has a note like this — the things that must never
             run out, because with them in the house, dinner is always
