@@ -140,6 +140,87 @@ export const posts: Post[] = [
       { src: "/images/journal/table-chicken.webp", alt: "A laden table with a whole roasted chicken in the foreground" },
     ],
   },
+  {
+    slug: "chargrilled-cauliflower-tarka-spice",
+    category: "From My Kitchen",
+    title: "Chargrilled Cauliflower Wedges with a Tarka Spice",
+    standfirst:
+      "Golden, charred cauliflower wedges on a bed of spiced hummus, finished with a tarka of browned butter, garlic, ginger and warm spices — generous, a little dramatic, and made to be shared from the middle of the table.",
+    hero: "/images/journal/cauliflower-tarka-hero.webp",
+    heroAlt:
+      "Chargrilled cauliflower wedges on spiced hummus, drizzled with tarka butter and scattered with parsley, crispy onions and walnuts.",
+    body: [
+      "Cauliflower does not need much to become the most interesting thing on the table — just heat, patience, and butter treated with respect. Cut into wedges with the core intact, grilled until the cut sides are crispy and golden, it holds its shape and eats like something far more elaborate than it is.",
+      "The tarka is where the magic happens: butter browned low and slow until it smells nutty, then spices, garlic and ginger swirled through while the pan is still gentle. Nothing rushed, nothing burnt — just fragrance, building. Spooned over the wedges on their bed of spiced hummus, it turns a humble vegetable into a centrepiece.",
+      "Serve it family-style, in the middle of the table, and let people help themselves. That's hosting etiquette the kind way: food that invites, rather than food that performs.",
+    ],
+    onTheTable:
+      "Put the platter down in the centre with warm bread for dragging through the hummus and tarka butter, and let it sit alongside roast chicken, grilled lamb, or a big grain salad. It serves 4–6 as a side, and it is just as happy at room temperature as it is warm — one less thing asking for you at the last minute.",
+    closing: "Char it well, butter it generously — the table will do the rest.",
+    recipe: {
+      title: "Chargrilled Cauliflower Wedges with a Tarka Spice",
+      sell: "Chargrilled cauliflower wedges on spiced hummus, finished with tarka spiced butter, parsley, crispy onions and toasted walnuts.",
+      meta: "Serves 4–6 as a side",
+      groups: [
+        {
+          name: "For the cauliflower",
+          items: [
+            "1 head of cauliflower",
+            "Olive oil",
+            "Salt and pepper",
+          ],
+        },
+        {
+          name: "For the tarka",
+          items: [
+            "125 g (about ½ cup) butter",
+            "3 garlic cloves, crushed",
+            "1 large thumb (20 g) ginger, grated",
+            "1 cinnamon stick",
+            "10 ml (2 tsp) cumin seeds",
+            "10 ml (2 tsp) fennel seeds",
+            "5 ml (1 tsp) ground coriander",
+            "5 ml (1 tsp) chilli flakes",
+            "5 ml (1 tsp) ground black pepper",
+            "5 ml (1 tsp) caraway seeds",
+          ],
+        },
+        {
+          name: "For the spiced hummus",
+          items: [
+            "1 tin chickpeas",
+            "80 ml (⅓ cup) olive oil",
+            "5 ml (1 tsp) salt",
+            "5 ml (1 tsp) smoked paprika",
+            "30 ml (2 tbsp) lemon juice",
+            "30 ml (2 tbsp) tahini",
+            "125 ml (½ cup) double thick yoghurt",
+          ],
+        },
+        {
+          name: "To serve",
+          items: [
+            "1 bunch of parsley",
+            "Crispy onions",
+            "Chopped and toasted walnuts",
+          ],
+        },
+      ],
+      method: [
+        { step: "Cook the cauliflower", text: "Preheat the oven to 200°C (400°F) and prepare a roasting tray with foil or parchment paper. Cut the head of cauliflower into wedges, keeping the core stem intact so they do not fall apart. Drizzle each wedge with enough olive oil to coat and season. Grill the cut sides of each cauliflower wedge until crispy and golden. While the cauliflower is underway, prepare the tarka spice." },
+        { step: "Prepare the tarka", text: "Add the butter to the pan and turn to a low heat, keeping an eye on it so that the milk solids in the butter don't burn. The butter is browned once it has a nutty aroma and a caramel colour tinge to it." },
+        { step: "Add the spices", text: "Add the spices, followed by the crushed garlic and grated ginger. Gently swirl the skillet, keeping the heat low — overheating the pan will lead to burnt spices. Once the spices are fragrant, season to taste, remove from the heat and set aside." },
+        { step: "Make the hummus spread", text: "In a blender add the chickpeas, olive oil, salt, smoked paprika, lemon juice and tahini. Blend until smooth. Add the yoghurt and blend until fully incorporated. Season to taste and set aside." },
+        { step: "Assemble", text: "On a shallow, flat serving platter, spread the hummus to create a 'bed' for the cauliflower wedges. Sprinkle with some smoked paprika to add a pop of colour." },
+        { step: "Finish", text: "Place the cauliflower wedges on top of the hummus dip and drizzle with the tarka spiced butter. Top with roughly chopped parsley and crispy onions. Alternatively you can use toasted walnuts or pine nuts for an extra crunchy element." },
+      ],
+      notes: [
+        "Cooking with spices: the key here is to cook the spices and aromatics. Spices in their pure powder form are raw and need to be cooked out before being served.",
+        "'Tarka' is a term used in Indian cuisine to describe a cooking technique involving the tempering of spices in hot oil or ghee (clarified butter). It's a fundamental step in many Indian recipes where whole or ground spices are heated in oil or ghee until they release their flavours and aromas, which are then infused into the dish. This technique is often used at the beginning or towards the end of cooking to enhance the flavour of various Indian dishes such as dals (lentil soups), curries, vegetables, and rice preparations. The spices commonly used in tarka can include mustard seeds, cumin seeds, fenugreek seeds, curry leaves, asafoetida, cloves, cinnamon, and more, depending on the recipe and regional variations.",
+        "Shortcut: buy a good quality hummus so you can skip the step entirely.",
+      ],
+    },
+  },
 ];
 
 // Only three of the book's tables are named publicly for now — the rest
