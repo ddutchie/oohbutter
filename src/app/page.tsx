@@ -5,7 +5,7 @@ import { posts, teaserTables, categories } from "@/lib/posts";
 import NewsletterForm from "@/components/NewsletterForm";
 import FridgeNote from "@/components/FridgeNote";
 import Logo, { ObBadge } from "@/components/Logo";
-import { StripePanel, PatternTile } from "@/components/Illustration";
+import { StripePanel, PatternTile, PanelBackdrop } from "@/components/Illustration";
 
 export default function Home() {
   return (
@@ -49,10 +49,12 @@ export default function Home() {
       </section>
       <div className="stripe-break" />
 
-      {/* Welcome */}
-      <section className="max-w-6xl mx-auto px-6 py-20 grid md:grid-cols-[1fr_auto_1fr] gap-10 items-center">
-        <StripePanel variant="lemon" className="hidden lg:block w-44 justify-self-start rounded-2xl -rotate-2 shadow-sm" />
-        <div className="max-w-3xl text-center">
+      {/* Welcome — trial: Jana's joined panels as a full backdrop,
+          text held on a cream card for readability */}
+      <section className="relative overflow-hidden py-20 md:py-28">
+        <PanelBackdrop className="absolute inset-0" />
+        <div className="relative max-w-3xl mx-auto px-6">
+        <div className="bg-cream/95 rounded-[2rem] shadow-md px-6 py-12 md:px-14 md:py-16 text-center">
         <p className="text-xs font-semibold tracking-[0.25em] text-tomato uppercase">The Ooh Butter Cookbook — Coming Soon</p>
         <h2 className="font-display text-5xl text-deep-olive mt-3">Hosting, without the panic.</h2>
         <p className="mt-6 text-lg leading-relaxed">
@@ -70,7 +72,7 @@ export default function Home() {
           kitchen — after all, butter adds richness, warmth, and joy.
         </p>
         </div>
-        <StripePanel variant="tomato" className="hidden lg:block w-44 justify-self-end rounded-2xl rotate-2 shadow-sm" />
+        </div>
       </section>
 
       {/* The book */}

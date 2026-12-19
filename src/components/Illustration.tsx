@@ -2,9 +2,8 @@ import Image from "next/image";
 import basePath from "@/lib/basePath";
 
 /* Jana's blue-and-cream stripe pattern panels (Book Design → Pattern),
-   chosen by Imke 13 Dec 2026. Interim source: cropped from Imke's Figma
-   screenshot because the Figma MCP View-seat limit blocks asset export —
-   replace with Jana's exported files when available (same filenames).
+   chosen by Imke 13 Dec 2026. Full-size exports supplied by Jana
+   16 Dec 2026 (1140×1600 panels; artwork is not vector, so no SVG).
    Brand guidance (04 · Pattern & illustration): generous section breaks /
    endpapers and margins only; never under body text. */
 
@@ -24,8 +23,8 @@ export function StripePanel({
       src={`${basePath}${src}`}
       alt=""
       aria-hidden="true"
-      width={908}
-      height={1270}
+      width={1140}
+      height={1600}
       className={className}
     />
   );
@@ -49,8 +48,8 @@ export function IllustrationStrip({ className = "" }: { className?: string }) {
 }
 
 /* Small Pattern-board tiles (blue-and-white stripes, tomato gingham,
-   lemon-on-stripes) — accents only; screenshot crops are low resolution
-   until Jana's exports replace them. */
+   lemon-on-stripes) — accents only; full-size exports from Jana,
+   16 Dec 2026. */
 export function PatternTile({
   name,
   className = "",
@@ -63,9 +62,27 @@ export function PatternTile({
       src={`${basePath}/images/illustration/${name}.webp`}
       alt=""
       aria-hidden="true"
-      width={546}
-      height={540}
+      width={1748}
+      height={1709}
       className={className}
+    />
+  );
+}
+
+/* Full panel backdrop: the lemon/rosé and tomato/bread panels are two
+   halves of one illustration (Jana, 16 Dec 2026), joined at the seam.
+   Trialled behind the homepage Welcome section with the text held on a
+   cream card, so body copy never sits directly on the artwork. */
+export function PanelBackdrop({ className = "" }: { className?: string }) {
+  return (
+    <div
+      aria-hidden="true"
+      className={className}
+      style={{
+        backgroundImage: `url(${basePath}/images/illustration/panel-backdrop.webp)`,
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+      }}
     />
   );
 }
